@@ -1,0 +1,68 @@
+{
+ "start": "22:00",
+ "end": "07:30",
+ "lanes": [
+  {
+   "id": "OT",
+   "label": "Otto"
+  },
+  {
+   "id": "LI",
+   "label": "Lise"
+  },
+  {
+   "id": "REC",
+   "label": "Records"
+  }
+ ],
+ "entries": [
+  {
+   "id": "tr1",
+   "lane": "LI",
+   "kind": "recorded",
+   "type": "event",
+   "start": "01:30",
+   "label": "Locks up; window whole",
+   "ref": "T03",
+   "requires": {
+    "evidence": "T03"
+   }
+  },
+  {
+   "id": "tr2",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "event",
+   "start": "07:05",
+   "label": "Window photographed: glass outside",
+   "ref": "T01",
+   "requires": {
+    "evidence": "T01"
+   }
+  },
+  {
+   "id": "tr3",
+   "lane": "OT",
+   "kind": "recorded",
+   "type": "transaction",
+   "start": "07:10",
+   "label": "Files insurance claim",
+   "ref": "T02",
+   "requires": {
+    "evidence": "T02"
+   }
+  },
+  {
+   "id": "tc1",
+   "lane": "OT",
+   "kind": "claimed",
+   "type": "event",
+   "start": "06:10",
+   "label": "Finds window smashed from the street",
+   "ref": "S_OT_STREET",
+   "requires": {
+    "statement": "S_OT_STREET"
+   }
+  }
+ ]
+}

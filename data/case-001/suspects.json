@@ -1,0 +1,362 @@
+{
+ "people": [
+  {
+   "id": "EL",
+   "name": "Eleanor Cole",
+   "short": "Eleanor",
+   "age": 44,
+   "occupation": "Architectural historian",
+   "role": "suspect",
+   "portraits": {
+    "neutral": "assets/images/portrait-eleanor-neutral.svg",
+    "guarded": "assets/images/portrait-eleanor-guarded.svg",
+    "shaken": "assets/images/portrait-eleanor-shaken.svg"
+   },
+   "approach": "direct",
+   "approachNote": "Answers plain questions plainly.",
+   "background": "Lecturer at Varnholt University. Married Adrian twelve years ago. Sits on the board of the Meridian Opera Trust.",
+   "relationship": "Spouse of the victim.",
+   "fields": [
+    {
+     "key": "claim",
+     "label": "Claimed whereabouts",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_EL_OPERA"
+       },
+       "text": "At the Meridian Opera House until the final curtain at 22:30."
+      },
+      {
+       "when": {
+        "contradiction": "C8"
+       },
+       "text": "Left the opera at 20:50; at the Hotel Corvane with a lawyer from 21:05 to 22:10."
+      }
+     ]
+    },
+    {
+     "key": "motive",
+     "label": "Possible motive",
+     "stages": [
+      {
+       "when": {
+        "any": [
+         {
+          "asked": "q_el_marriage"
+         },
+         {
+          "asked": "q_el_prenup"
+         }
+        ]
+       },
+       "text": "A failing marriage and a severe prenuptial agreement."
+      },
+      {
+       "when": {
+        "evidence": "E20"
+       },
+       "text": "Named beneficiary of a $5 million life policy."
+      },
+      {
+       "when": {
+        "all": [
+         {
+          "evidence": "E20"
+         },
+         {
+          "any": [
+           {
+            "asked": "q_el_marriage"
+           },
+           {
+            "asked": "q_el_prenup"
+           }
+          ]
+         }
+        ]
+       },
+       "text": "A failing marriage, a severe prenuptial agreement, and the main beneficiary of a $5 million life policy."
+      }
+     ]
+    },
+    {
+     "key": "alibi",
+     "label": "Alibi",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_EL_OPERA"
+       },
+       "text": "The opera. Nobody has confirmed it."
+      },
+      {
+       "when": {
+        "evidence": "E14"
+       },
+       "text": "Hotel Corvane receipt, 21:05 to 22:10, with her lawyer Ines Varga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MA",
+   "name": "Marcus Reed",
+   "short": "Marcus",
+   "age": 49,
+   "occupation": "Co-founder and chief operating officer, Cole-Reed Systems",
+   "role": "suspect",
+   "portraits": {
+    "neutral": "assets/images/portrait-marcus-neutral.svg",
+    "guarded": "assets/images/portrait-marcus-guarded.svg",
+    "shaken": "assets/images/portrait-marcus-shaken.svg"
+   },
+   "approach": "documents",
+   "approachNote": "Trusts paper more than people.",
+   "background": "Built Cole-Reed's sales operation from a rented desk. Twice divorced. Recently mortgaged his house to cover a failed property investment.",
+   "relationship": "The victim's business partner.",
+   "fields": [
+    {
+     "key": "claim",
+     "label": "Claimed whereabouts",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_MA_HQ"
+       },
+       "text": "At Cole-Reed headquarters all evening."
+      },
+      {
+       "when": {
+        "contradiction": "C7"
+       },
+       "text": "At Halden Tower from 20:02 to 20:41, then headquarters from 21:08."
+      }
+     ]
+    },
+    {
+     "key": "motive",
+     "label": "Possible motive",
+     "stages": [
+      {
+       "when": {
+        "any": [
+         {
+          "asked": "q_ma_sale"
+         },
+         {
+          "asked": "q_ma_debt"
+         }
+        ]
+       },
+       "text": "Adrian was blocking the sale of the company, and Marcus owes $600,000."
+      }
+     ]
+    },
+    {
+     "key": "alibi",
+     "label": "Alibi",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_MA_HQ"
+       },
+       "text": "Headquarters. Not yet confirmed."
+      },
+      {
+       "when": {
+        "evidence": "E17"
+       },
+       "text": "Headquarters badge log: in at 21:08, out at 23:20."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DA",
+   "name": "Daniel Brooks",
+   "short": "Daniel",
+   "age": 31,
+   "occupation": "Personal assistant to the chief executive",
+   "role": "suspect",
+   "portraits": {
+    "neutral": "assets/images/portrait-daniel-neutral.svg",
+    "guarded": "assets/images/portrait-daniel-guarded.svg",
+    "shaken": "assets/images/portrait-daniel-shaken.svg"
+   },
+   "approach": "patient",
+   "approachNote": "Fills a silence if you leave one.",
+   "background": "Joined Cole-Reed four years ago from a temp agency. Runs Adrian's calendar, correspondence and travel. Lives alone in Eastmoor.",
+   "relationship": "The victim's personal assistant.",
+   "fields": [
+    {
+     "key": "claim",
+     "label": "Claimed whereabouts",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_DA_LEFT"
+       },
+       "text": "Left Halden Tower at 20:47 and went home."
+      },
+      {
+       "when": {
+        "all": [
+         {
+          "statement": "S_DA_LEFT"
+         },
+         {
+          "statement": "S_DA_HOME"
+         }
+        ]
+       },
+       "text": "Left at 20:47, walked to the station, home in Eastmoor by 21:20, took Adrian's call there at 22:14."
+      }
+     ]
+    },
+    {
+     "key": "motive",
+     "label": "Possible motive",
+     "stages": [
+      {
+       "when": {
+        "asked": "q_da_promotion"
+       },
+       "text": "Overworked, and refused a promotion he had been promised."
+      }
+     ]
+    },
+    {
+     "key": "alibi",
+     "label": "Alibi",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_DA_HOME"
+       },
+       "text": "At home alone in Eastmoor. The 22:14 call is his only confirmation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SO",
+   "name": "Sophia Bennett",
+   "short": "Sophia",
+   "age": 36,
+   "occupation": "Investigative journalist, The Varnholt Ledger",
+   "role": "suspect",
+   "portraits": {
+    "neutral": "assets/images/portrait-sophia-neutral.svg",
+    "guarded": "assets/images/portrait-sophia-guarded.svg",
+    "shaken": "assets/images/portrait-sophia-shaken.svg"
+   },
+   "approach": "candid",
+   "approachNote": "Trades honesty for honesty.",
+   "background": "Eleven years at the Ledger. Shortlisted twice for the Harrow Prize for financial reporting.",
+   "relationship": "Subject of the victim's defamation lawsuit.",
+   "fields": [
+    {
+     "key": "claim",
+     "label": "Claimed whereabouts",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_SO_NEVER"
+       },
+       "text": "Never entered Halden Tower."
+      },
+      {
+       "when": {
+        "contradiction": "C9"
+       },
+       "text": "Waited in the lobby from 21:12 to 21:34 after an anonymous invitation."
+      }
+     ]
+    },
+    {
+     "key": "motive",
+     "label": "Possible motive",
+     "stages": [
+      {
+       "when": {
+        "evidence": "E22"
+       },
+       "text": "Adrian's defamation lawsuit threatened to end her career."
+      }
+     ]
+    },
+    {
+     "key": "alibi",
+     "label": "Alibi",
+     "stages": [
+      {
+       "when": {
+        "contradiction": "C9"
+       },
+       "text": "On the lobby camera from 21:12 to 21:34. No lift journey recorded on her pass."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RO",
+   "name": "Rosa Delgado",
+   "short": "Rosa",
+   "age": 58,
+   "occupation": "Live-in housekeeper",
+   "role": "witness",
+   "portraits": {
+    "neutral": "assets/images/portrait-rosa-neutral.svg",
+    "guarded": "assets/images/portrait-rosa-guarded.svg",
+    "shaken": "assets/images/portrait-rosa-shaken.svg"
+   },
+   "approach": "gentle",
+   "approachNote": "Opens up to kindness.",
+   "background": "Has kept house for the Coles for eleven years. Born in Porto. Calls her sister every Thursday evening.",
+   "relationship": "Housekeeper to the victim, and the witness who heard him at 22:15.",
+   "fields": [
+    {
+     "key": "claim",
+     "label": "Claimed whereabouts",
+     "stages": [
+      {
+       "when": {
+        "statement": "S_RO_CALL"
+       },
+       "text": "Staff room, on a video call with her sister, 20:55 to 21:50."
+      }
+     ]
+    },
+    {
+     "key": "motive",
+     "label": "Possible motive",
+     "stages": [
+      {
+       "when": {
+        "asked": "q_ro_evening"
+       },
+       "text": "None known."
+      }
+     ]
+    },
+    {
+     "key": "alibi",
+     "label": "Alibi",
+     "stages": [
+      {
+       "when": {
+        "evidence": "E06"
+       },
+       "text": "Video call log with her sister in Porto, 20:55 to 21:50 (attached to E06)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

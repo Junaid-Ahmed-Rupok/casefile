@@ -1,0 +1,123 @@
+{
+ "subjects": {
+  "OT": {
+   "intro": "Inspector. Thirty years I've had this window. Thirty years.",
+   "unmoved": "I don't know what you want me to say about that.",
+   "rebuttal": "That proves nothing. Somebody broke my window!",
+   "compareDefault": "Lise is a good girl. She left before it happened.",
+   "compare": {},
+   "statements": {
+    "S_OT_STREET": {
+     "text": "Someone smashed it from the street in the night. A burglar.",
+     "summary": "Someone smashed the window from the street.",
+     "press": {
+      "lines": [
+       "They must have used a brick. Or a bar. Something heavy. From outside, obviously."
+      ]
+     },
+     "gap": {
+      "explain": "Otto says the window was broken from the street. Glass falls away from the blow. Where did the glass land?",
+      "nudge": "Where did the glass fall?"
+     }
+    },
+    "S_OT_STREET_R": {
+     "revised": true,
+     "text": "I broke it myself, from inside. The rent... I needed the money.",
+     "summary": "I broke it myself."
+    }
+   },
+   "questions": [
+    {
+     "id": "q_ot_night",
+     "topic": "The night",
+     "label": "Last night",
+     "ask": "What happened last night?",
+     "response": [
+      "I was asleep at home. I came in at ten past six and there it was.",
+      {
+       "stmt": "S_OT_STREET"
+      }
+     ],
+     "bonus": "My father put that window in. I used to press my nose against it."
+    },
+    {
+     "id": "q_ot_money",
+     "topic": "Motive",
+     "label": "The business",
+     "ask": "How is business?",
+     "response": [
+      "Slow. Since the market moved, slow. The rent is... it's late. Two months. That's not a crime."
+     ]
+    }
+   ],
+   "challenges": [
+    {
+     "statement": "S_OT_STREET",
+     "evidence": [
+      "T01"
+     ],
+     "contradiction": "X1",
+     "revised": "S_OT_STREET_R",
+     "expression": "shaken",
+     "response": [
+      "The glass is outside. Yes. I know where the glass is. I swept the inside myself.",
+      "I did it. From inside, with the rolling pin. The rent... I needed the money. There was no burglar."
+     ]
+    }
+   ],
+   "reactions": {
+    "T02": "My claim. Everything on it is true. Mostly.",
+    "T03": "Lise is careful. If she says the window was fine, it was fine."
+   }
+  },
+  "LI": {
+   "intro": "I already told the officer. I'll tell you too.",
+   "unmoved": "That doesn't mean anything to me.",
+   "rebuttal": "That has nothing to do with what I said.",
+   "compareDefault": "I can only tell you what I saw when I left.",
+   "compare": {},
+   "statements": {
+    "S_LI_FINE": {
+     "text": "The window was whole when I locked up at half past one.",
+     "summary": "The window was whole at 01:30.",
+     "press": {
+      "lines": [
+       "I always check. Otto makes me check. Ovens, trays, window, till."
+      ]
+     },
+     "gap": {
+      "explain": "Lise's note agrees with her. This statement is true.",
+      "nudge": "Her note agrees with her."
+     }
+    }
+   },
+   "questions": [
+    {
+     "id": "q_li_night",
+     "topic": "The night",
+     "label": "Locking up",
+     "ask": "Tell me about locking up.",
+     "response": [
+      {
+       "stmt": "S_LI_FINE"
+      }
+     ]
+    },
+    {
+     "id": "q_li_otto",
+     "topic": "People",
+     "label": "Otto",
+     "ask": "How has Otto been lately?",
+     "response": [
+      "Worried. He keeps asking me how much glass costs. I thought he was joking."
+     ]
+    }
+   ],
+   "challenges": [],
+   "reactions": {
+    "T01": "Most of that glass is on the pavement. That is weird, isn't it?",
+    "T02": "Four thousand dollars? The float was eighty."
+   }
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "case-000",
+ "number": "000",
+ "title": "The Broken Window",
+ "category": "Insurance fraud",
+ "location": "Brandt's Bakery, Lantern Street, Varnholt",
+ "date": "Monday, 4 November 2024",
+ "status": "Open",
+ "playtime": "2 min",
+ "description": "Otto Brandt says someone smashed his bakery window overnight and took the till float. His insurer wants it checked before paying out. One photograph, two statements, one claim form. Decide whether Otto is telling the truth.",
+ "victim": {
+  "name": "Brandt's Bakery",
+  "age": null,
+  "role": "Family bakery, 30 years on Lantern Street",
+  "portrait": "assets/images/thumb-case-000.svg",
+  "profile": "A small bakery with a large front window. Business has been slow since the market moved.",
+  "tod": "Overnight, 3 to 4 November",
+  "found": "By Otto Brandt at 06:10.",
+  "cause": "Front window broken; till float reported missing."
+ },
+ "scene": {
+  "image": "assets/images/scene-bakery.svg",
+  "alt": "A bakery shopfront at dawn with a broken front window.",
+  "hotspots": [
+   {
+    "id": "window",
+    "label": "Broken window",
+    "x": 30,
+    "y": 25,
+    "w": 40,
+    "h": 40,
+    "reveals": [
+     "T01"
+    ],
+    "text": "You photograph the window and the pavement beneath it."
+   }
+  ]
+ },
+ "startEvidence": [
+  "T02",
+  "T03"
+ ],
+ "startStatements": [],
+ "locations": [
+  {
+   "id": "bakery",
+   "name": "Brandt's Bakery"
+  }
+ ],
+ "travel": [],
+ "motives": [
+  {
+   "id": "TM1",
+   "text": "Claiming insurance money"
+  },
+  {
+   "id": "TM2",
+   "text": "Stealing the till float"
+  },
+  {
+   "id": "TM3",
+   "text": "Revenge on the owner"
+  }
+ ],
+ "reportEvents": [],
+ "report": {
+  "sections": [
+   "culprit",
+   "motive",
+   "evidence",
+   "contradictions"
+  ],
+  "sequenceLength": 0,
+  "evidenceCount": 1,
+  "contradictionCount": 1,
+  "testimonyCount": 0
+ },
+ "contradictions": [
+  {
+   "id": "X1",
+   "title": "Broken from the inside",
+   "claim": "Someone smashed the window from the street",
+   "conclusion": "The glass fell outward, so the window was broken from inside the shop.",
+   "type": "act",
+   "pairs": [
+    [
+     "S_OT_STREET",
+     "T01"
+    ]
+   ]
+  }
+ ],
+ "tutorial": {
+  "steps": [
+   {
+    "id": "welcome",
+    "title": "Your workstation",
+    "text": "Every case lives here. The rail on the left (or the bar at the bottom on a phone) moves between the seven sections. This prologue takes about two minutes.",
+    "target": ".ws-rail",
+    "next": true
+   },
+   {
+    "id": "scene",
+    "title": "Examine the scene",
+    "text": "Select the broken window in the scene to examine it. Hotspots in the scene give you evidence.",
+    "target": ".hotspot[data-id=\"window\"]",
+    "waitFor": {
+     "evidence": "T01"
+    },
+    "section": "overview"
+   },
+   {
+    "id": "lab",
+    "title": "Open the Evidence Laboratory",
+    "text": "Choose Evidence in the menu to see everything you have found.",
+    "target": "[data-section=\"evidence\"]",
+    "waitFor": {
+     "section": "evidence"
+    }
+   },
+   {
+    "id": "tag",
+    "title": "Tag what you trust",
+    "text": "Open the photograph and tag it Trusted. Tags are your private notes on reliability, and you can change them at any time.",
+    "target": ".ev-card[data-id=\"T01\"], .tagger",
+    "waitFor": {
+     "tag": {
+      "id": "T01",
+      "value": "trusted"
+     }
+    }
+   },
+   {
+    "id": "ask",
+    "title": "Question Otto",
+    "text": "Go to the Interrogation Room, choose Otto Brandt and ask him about last night.",
+    "target": "[data-section=\"interrogation\"], [data-person=\"OT\"], [data-qid=\"q_ot_night\"]",
+    "waitFor": {
+     "asked": "q_ot_night"
+    }
+   },
+   {
+    "id": "challenge",
+    "title": "Challenge a statement",
+    "text": "Choose Challenge, pick Otto's statement about the street, then present the photograph that disproves it.",
+    "target": "[data-mode=\"challenge\"]",
+    "waitFor": {
+     "contradiction": "X1"
+    }
+   },
+   {
+    "id": "board",
+    "title": "Connect the evidence",
+    "text": "On the Investigation Board, draw a thread between two items: drag from one red pin to another card, or select a card and use Connect to.",
+    "target": "[data-section=\"board\"]",
+    "waitFor": {
+     "thread": true
+    }
+   },
+   {
+    "id": "report",
+    "title": "File your report",
+    "text": "Open the Report, name the culprit and motive, attach your proof, then submit.",
+    "target": "[data-section=\"report\"]",
+    "waitFor": {
+     "submitted": true
+    }
+   }
+  ]
+ }
+}

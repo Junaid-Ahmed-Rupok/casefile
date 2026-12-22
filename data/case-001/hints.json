@@ -1,0 +1,117 @@
+{
+ "fallback": "You have what you need. Attach your strongest proof to the report and name the culprit.",
+ "steps": [
+  {
+   "id": "call",
+   "done": {
+    "contradiction": "C1"
+   },
+   "levels": [
+    "The last call deserves a second look.",
+    "Compare the call record with Daniel's account of where he was.",
+    "Daniel says he answered in Eastmoor. His phone answered through a cell inside Halden Tower."
+   ]
+  },
+  {
+   "id": "scene",
+   "done": {
+    "all": [
+     {
+      "hotspot": "phone"
+     },
+     {
+      "hotspot": "notepad"
+     },
+     {
+      "hotspot": "intray"
+     },
+     {
+      "hotspot": "window"
+     }
+    ]
+   },
+   "levels": [
+    "The office still has things to tell you.",
+    "Search the desk phone, the notepad, the in-tray and the window in the Case Overview.",
+    "Every hotspot in the scene yields evidence. The handset and the window matter most."
+   ]
+  },
+  {
+   "id": "rain",
+   "done": {
+    "contradiction": "C2"
+   },
+   "levels": [
+    "Daniel remembers the weather very clearly.",
+    "Compare the weather station record with Daniel's walk to the station.",
+    "Daniel says he got soaked after leaving at 20:47. The weather station shows it stayed dry until 21:55."
+   ]
+  },
+  {
+   "id": "handset",
+   "done": {
+    "contradiction": "C3"
+   },
+   "levels": [
+    "Ask who could actually have lifted that handset.",
+    "Set the handset blood analysis against the call record.",
+    "The handset was first lifted at least 45 minutes after the attack. Adrian did not make the 22:14 call."
+   ]
+  },
+  {
+   "id": "voice",
+   "done": {
+    "contradiction": "C4"
+   },
+   "levels": [
+    "Rosa is honest. That does not make her right.",
+    "Ask Rosa for the exact words she heard, then look at what the search turns up.",
+    "Rosa's words match a 12 November dictation played at 22:14 on tablet CR-T-114. Challenge her statement with the dictation log."
+   ]
+  },
+  {
+   "id": "folder",
+   "done": {
+    "contradiction": "C5"
+   },
+   "levels": [
+    "Something arrived at 18:40, and it is not in the office now.",
+    "Search the in-tray, then ask Daniel about the red folder.",
+    "Daniel says he never saw a red folder. The courier receipt carries his signature."
+   ]
+  },
+  {
+   "id": "tablet",
+   "done": {
+    "evidence": "E15"
+   },
+   "levels": [
+    "Who made the Northlight approvals is a question of hands, not names.",
+    "Examine the courier receipt, then the auditor's email.",
+    "The auditor names device CR-T-114. Look it up: the asset register assigns it to Daniel Brooks."
+   ]
+  },
+  {
+   "id": "card",
+   "done": {
+    "evidence": "E21"
+   },
+   "levels": [
+    "Somebody came back without using the front door.",
+    "Examine the building access log closely.",
+    "Trace spare card 0007 from the access log. The key register shows who signed it out."
+   ]
+  },
+  {
+   "id": "calendar",
+   "done": {
+    "contradiction": "C6"
+   },
+   "levels": [
+    "The 21:00 appointment is a little too convenient.",
+    "Check when the calendar entry was created against when Adrian was attacked.",
+    "The 21:00 'Marcus' entry was created at 21:52, after the attack. Marcus badged into headquarters at 21:08."
+   ]
+  }
+ ]
+}

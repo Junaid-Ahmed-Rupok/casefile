@@ -1,0 +1,57 @@
+{
+ "items": [
+  {
+   "id": "T01",
+   "title": "Photograph of the window",
+   "category": "physical",
+   "people": [
+    "OT"
+   ],
+   "related": [
+    "T02"
+   ],
+   "visual": "assets/images/ev-t01.svg",
+   "location": "Shopfront, Lantern Street",
+   "foundAt": "Scene search",
+   "summary": "Where the broken glass landed.",
+   "transcript": {
+    "easy": "Photograph of the broken window at 07:05.\n\n{{Almost all the glass lies outside, on the pavement.}} Very little fell into the shop.\n{{Glass falls away from the blow, so this window was struck from inside.}}",
+    "normal": "Photograph of the broken window at 07:05.\n\nAlmost all the glass lies outside, on the pavement. Very little fell into the shop.",
+    "hard": "IMG 0705: glass distribution approx. 90% exterior (pavement), 10% interior."
+   }
+  },
+  {
+   "id": "T02",
+   "title": "Insurance claim form",
+   "category": "financial",
+   "people": [
+    "OT"
+   ],
+   "related": [
+    "T01"
+   ],
+   "visual": "assets/images/ev-t02.svg",
+   "location": "Harbour Mutual",
+   "foundAt": "Supplied by the insurer",
+   "summary": "Otto's claim for the window and the till float.",
+   "transcript": {
+    "easy": "HARBOUR MUTUAL · CLAIM 7731\nClaimant: Otto Brandt\nFiled: 4 Nov 2024, 07:10\nReason: \"Window smashed from the street by a burglar. Till float stolen.\"\nAmount: {{$4,000}}",
+    "normal": "HARBOUR MUTUAL · CLAIM 7731\nClaimant: Otto Brandt\nFiled: 4 Nov 2024, 07:10\nReason: \"Window smashed from the street by a burglar. Till float stolen.\"\nAmount: $4,000"
+   }
+  },
+  {
+   "id": "T03",
+   "title": "Lise's shift note",
+   "category": "testimonial",
+   "people": [
+    "LI"
+   ],
+   "related": [],
+   "visual": "assets/images/ev-t03.svg",
+   "location": "Bakery back room",
+   "foundAt": "Scene search",
+   "summary": "What the night baker wrote when she locked up.",
+   "transcript": "\"Ovens off, trays out, window fine, till float in the drawer. Locked up 01:30. Lise.\""
+  }
+ ]
+}

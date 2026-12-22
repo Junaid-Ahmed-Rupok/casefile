@@ -1,0 +1,405 @@
+{
+ "id": "case-001",
+ "number": "001",
+ "title": "The Last Call",
+ "category": "Homicide",
+ "location": "Halden Tower, 38th floor, Varnholt",
+ "date": "Thursday, 14 November 2024",
+ "status": "Open",
+ "playtime": "30 min",
+ "description": "Adrian Cole, co-founder of Cole-Reed Systems, was found dead in the private office of his apartment at 22:48. Everyone agrees on one thing: at 22:14 he phoned his assistant, and his housekeeper heard him speaking through the office door. If Adrian was alive at 22:14, half the people around him are in the clear. Prove whether he was.",
+ "premise": "Adrian phoned his assistant at 22:14, and the housekeeper heard him speaking. Everyone therefore believes he was alive at 22:14.",
+ "victim": {
+  "name": "Adrian Cole",
+  "age": 47,
+  "role": "Co-founder and chief executive, Cole-Reed Systems",
+  "portrait": "assets/images/portrait-adrian.svg",
+  "profile": "Founded Cole-Reed Systems with Marcus Reed eleven years ago. Exacting, private, and lately at odds with almost everyone close to him: his partner over a sale, his wife over their marriage, a journalist over a lawsuit.",
+  "tod": "21:00 to 23:00 (estimated)",
+  "found": "By Eleanor Cole at 22:48. Emergency call at 22:51.",
+  "cause": "Blunt force injury to the head."
+ },
+ "scene": {
+  "image": "assets/images/scene-office.svg",
+  "alt": "Adrian Cole's private office at night: a broad desk with a telephone, a notepad and an empty in-tray, rain-streaked windows behind.",
+  "hotspots": [
+   {
+    "id": "phone",
+    "label": "Desk phone",
+    "x": 31.5,
+    "y": 55,
+    "w": 9.5,
+    "h": 9,
+    "reveals": [
+     "E12"
+    ],
+    "text": "Smears of blood on the handset. The forensic unit takes it for analysis and reports back within the hour."
+   },
+   {
+    "id": "notepad",
+    "label": "Notepad",
+    "x": 50.5,
+    "y": 60,
+    "w": 8.5,
+    "h": 7,
+    "reveals": [
+     "E04"
+    ],
+    "text": "The top sheet is blank, but the pen pressed hard on the page above it. A graphite rubbing brings the words back."
+   },
+   {
+    "id": "intray",
+    "label": "In-tray",
+    "x": 64.5,
+    "y": 55,
+    "w": 9.5,
+    "h": 8,
+    "reveals": [
+     "E10"
+    ],
+    "text": "The in-tray is empty, but a courier receipt is clipped to its edge. Whatever it records is no longer in the office."
+   },
+   {
+    "id": "window",
+    "label": "Window",
+    "x": 8,
+    "y": 13,
+    "w": 22,
+    "h": 36,
+    "reveals": [
+     "E13"
+    ],
+    "text": "Rain beads on the glass. You request the harbour weather station record for the evening."
+   }
+  ]
+ },
+ "startEvidence": [
+  "E01",
+  "E05",
+  "E06",
+  "E07",
+  "E09",
+  "E18",
+  "E19",
+  "E20"
+ ],
+ "startStatements": [],
+ "locations": [
+  {
+   "id": "halden",
+   "name": "Halden Tower"
+  },
+  {
+   "id": "meridian",
+   "name": "Meridian Opera House"
+  },
+  {
+   "id": "corvane",
+   "name": "Hotel Corvane"
+  },
+  {
+   "id": "hq",
+   "name": "Cole-Reed HQ, Marrow Quay"
+  },
+  {
+   "id": "eastmoor",
+   "name": "Daniel's flat, Eastmoor"
+  },
+  {
+   "id": "station",
+   "name": "Varnholt Central station"
+  },
+  {
+   "id": "porto",
+   "name": "Porto (video call)"
+  }
+ ],
+ "travel": [
+  {
+   "a": "halden",
+   "b": "meridian",
+   "minutes": 20,
+   "mode": "car"
+  },
+  {
+   "a": "halden",
+   "b": "corvane",
+   "minutes": 12,
+   "mode": "car"
+  },
+  {
+   "a": "halden",
+   "b": "hq",
+   "minutes": 25,
+   "mode": "car"
+  },
+  {
+   "a": "halden",
+   "b": "eastmoor",
+   "minutes": 30,
+   "mode": "train and walk"
+  },
+  {
+   "a": "halden",
+   "b": "station",
+   "minutes": 8,
+   "mode": "walk"
+  },
+  {
+   "a": "meridian",
+   "b": "corvane",
+   "minutes": 10,
+   "mode": "car"
+  },
+  {
+   "a": "station",
+   "b": "eastmoor",
+   "minutes": 22,
+   "mode": "train and walk"
+  }
+ ],
+ "codeReference": [
+  "TCELL: cell that carried the answering phone. HT-xx = Halden Tower indoor cells. EM-xx = Eastmoor masts. VC-xx = Varnholt Central.",
+  "Access doors: D01 = lobby, D04 = service entrance. LA = residents' lift, LS = service lift. DIR I = in, O = out.",
+  "Weather: RR = rainfall in millimetres per hour. 0.0 = dry.",
+  "Forensic transfer pattern T-3 = blood had partly dried before contact.",
+  "Calendar: crt = created, mod = modified, src = device that made the change."
+ ],
+ "motives": [
+  {
+   "id": "M1",
+   "text": "Concealing the Northlight theft"
+  },
+  {
+   "id": "M2",
+   "text": "Escaping a severe prenuptial agreement"
+  },
+  {
+   "id": "M3",
+   "text": "Forcing through the company sale to clear a debt"
+  },
+  {
+   "id": "M4",
+   "text": "Stopping a defamation lawsuit"
+  },
+  {
+   "id": "M5",
+   "text": "Revenge for a withdrawn promotion"
+  },
+  {
+   "id": "M6",
+   "text": "Collecting the life insurance payout"
+  }
+ ],
+ "reportEvents": [
+  {
+   "id": "R6",
+   "text": "Marcus returns to the apartment at 21:00"
+  },
+  {
+   "id": "R2",
+   "text": "Daniel re-enters with card 0007"
+  },
+  {
+   "id": "R9",
+   "text": "Adrian phones Daniel to cancel the car"
+  },
+  {
+   "id": "R4",
+   "text": "Daniel plants the calendar entry"
+  },
+  {
+   "id": "R7",
+   "text": "Eleanor leaves the opera early to confront Adrian"
+  },
+  {
+   "id": "R1",
+   "text": "The audit reaches Adrian"
+  },
+  {
+   "id": "R8",
+   "text": "Sophia goes up to the 38th floor"
+  },
+  {
+   "id": "R5",
+   "text": "Daniel stages the last call"
+  },
+  {
+   "id": "R3",
+   "text": "Daniel kills Adrian"
+  }
+ ],
+ "report": {
+  "sections": [
+   "culprit",
+   "motive",
+   "sequence",
+   "evidence",
+   "testimony",
+   "contradictions"
+  ],
+  "sequenceLength": 5,
+  "evidenceCount": 5,
+  "testimonyCount": 2,
+  "contradictionCount": 5
+ },
+ "contradictions": [
+  {
+   "id": "C1",
+   "title": "The call came from inside the tower",
+   "claim": "Daniel took the call at home in Eastmoor",
+   "conclusion": "His phone was inside Halden Tower.",
+   "type": "place",
+   "pairs": [
+    [
+     "S_DA_HOME",
+     "E01"
+    ]
+   ]
+  },
+  {
+   "id": "C2",
+   "title": "Soaked by rain that had not fallen",
+   "claim": "Daniel got soaked after leaving at 20:47",
+   "conclusion": "He was outside after 21:55.",
+   "type": "time",
+   "pairs": [
+    [
+     "S_DA_SOAKED",
+     "E13"
+    ]
+   ]
+  },
+  {
+   "id": "C3",
+   "title": "A dead man cannot lift a phone",
+   "claim": "Adrian made the 22:14 call",
+   "conclusion": "Adrian was attacked by 21:29 at the latest.",
+   "type": "act",
+   "pairs": [
+    [
+     "S_DA_CALLED",
+     "E12"
+    ],
+    [
+     "E01",
+     "E12"
+    ],
+    [
+     "S_RO_VOICE",
+     "E12"
+    ]
+   ]
+  },
+  {
+   "id": "C4",
+   "title": "The voice was a recording",
+   "claim": "Rosa heard Adrian alive",
+   "conclusion": "She heard a recording.",
+   "type": "act",
+   "pairs": [
+    [
+     "S_RO_VOICE",
+     "E16"
+    ],
+    [
+     "E06",
+     "E16"
+    ]
+   ]
+  },
+  {
+   "id": "C5",
+   "title": "His signature on the receipt",
+   "claim": "Daniel never saw a red folder",
+   "conclusion": "He signed for it.",
+   "type": "record",
+   "pairs": [
+    [
+     "S_DA_FOLDER",
+     "E10"
+    ]
+   ]
+  },
+  {
+   "id": "C6",
+   "title": "An appointment made after the fact",
+   "claim": "Adrian scheduled Marcus for 21:00",
+   "conclusion": "The entry was created after the attack, and Marcus was elsewhere.",
+   "type": "time",
+   "pairs": [
+    [
+     "E09",
+     "E12"
+    ],
+    [
+     "E09",
+     "E17"
+    ],
+    [
+     "S_DA_CAL",
+     "E17"
+    ],
+    [
+     "S_DA_CAL",
+     "E12"
+    ]
+   ]
+  },
+  {
+   "id": "C7",
+   "title": "Marcus was there",
+   "claim": "Marcus never saw Adrian that day",
+   "conclusion": "He visited from 20:02 to 20:41.",
+   "type": "place",
+   "pairs": [
+    [
+     "S_MA_NEVER",
+     "E07"
+    ],
+    [
+     "S_MA_NEVER",
+     "E19"
+    ],
+    [
+     "S_MA_HQ",
+     "E07"
+    ]
+   ]
+  },
+  {
+   "id": "C8",
+   "title": "No curtain call",
+   "claim": "Eleanor stayed at the opera",
+   "conclusion": "She was at the Hotel Corvane.",
+   "type": "place",
+   "pairs": [
+    [
+     "S_EL_OPERA",
+     "E14"
+    ],
+    [
+     "S_EL_OPERA",
+     "E07"
+    ]
+   ]
+  },
+  {
+   "id": "C9",
+   "title": "In the lobby all along",
+   "claim": "Sophia never entered the tower",
+   "conclusion": "She was in the lobby.",
+   "type": "place",
+   "pairs": [
+    [
+     "S_SO_NEVER",
+     "E05"
+    ],
+    [
+     "S_SO_NEVER",
+     "E07"
+    ]
+   ]
+  }
+ ]
+}

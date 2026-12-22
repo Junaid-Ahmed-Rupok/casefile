@@ -1,0 +1,78 @@
+{
+ "culprit": "OT",
+ "motive": "TM1",
+ "sequence": [],
+ "evidenceKey": [
+  "T01",
+  "T02"
+ ],
+ "contradictionKey": [
+  "X1"
+ ],
+ "points": {
+  "culprit": 40,
+  "motive": 20,
+  "evidencePer": 20,
+  "evidenceMax": 20,
+  "contradictionPer": 20,
+  "contradictionMax": 20
+ },
+ "truth": "The window was broken from the inside.",
+ "exonerations": {
+  "LI": {
+   "text": "Lise locked up at 01:30 and her note records a whole window. The glass on the pavement shows the blow came from inside the shop, which only Otto could enter after she left.",
+   "evidence": [
+    "T03",
+    "T01"
+   ]
+  }
+ },
+ "reconstruction": [
+  {
+   "time": "01:30",
+   "text": "Lise locks up. The window is whole and the till float is in the drawer."
+  },
+  {
+   "time": "Before 06:10",
+   "text": "Otto lets himself in and breaks the window from inside with a rolling pin. The glass falls onto the pavement."
+  },
+  {
+   "time": "07:10",
+   "text": "Otto files a $4,000 insurance claim for a burglary that never happened."
+  }
+ ],
+ "classes": {
+  "T01": "factual",
+  "T02": "deceptive",
+  "T03": "factual",
+  "S_OT_STREET": "deceptive",
+  "S_LI_FINE": "factual"
+ },
+ "classNotes": {
+  "T02": "Otto's claim describes a burglary that never happened."
+ },
+ "newspaper": {
+  "name": "The Varnholt Ledger",
+  "closed": {
+   "headline": "BAKER ADMITS SMASHING OWN WINDOW",
+   "deck": "Insurance claim withdrawn after glass tells the story",
+   "body": [
+    "Otto Brandt has withdrawn a $4,000 insurance claim after admitting he broke his own shop window. The glass, investigators noted, had fallen the wrong way."
+   ]
+  },
+  "secured": {
+   "headline": "BAKERY CLAIM WITHDRAWN",
+   "deck": "Owner admits the burglary was staged",
+   "body": [
+    "A $4,000 claim has been withdrawn."
+   ]
+  },
+  "wrong": {
+   "headline": "BAKERY CASE STALLS",
+   "deck": "The accused is cleared",
+   "body": [
+    "The investigation continues."
+   ]
+  }
+ }
+}

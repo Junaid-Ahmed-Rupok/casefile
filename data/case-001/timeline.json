@@ -1,0 +1,412 @@
+{
+ "start": "18:00",
+ "end": "23:30",
+ "lanes": [
+  {
+   "id": "AC",
+   "label": "Adrian",
+   "portrait": "assets/images/portrait-adrian.svg"
+  },
+  {
+   "id": "EL",
+   "label": "Eleanor"
+  },
+  {
+   "id": "MA",
+   "label": "Marcus"
+  },
+  {
+   "id": "DA",
+   "label": "Daniel"
+  },
+  {
+   "id": "SO",
+   "label": "Sophia"
+  },
+  {
+   "id": "RO",
+   "label": "Rosa"
+  },
+  {
+   "id": "REC",
+   "label": "Records"
+  }
+ ],
+ "entries": [
+  {
+   "id": "r01",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "message",
+   "start": "18:05",
+   "label": "Auditor emails Adrian",
+   "ref": "E02",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E02"
+   }
+  },
+  {
+   "id": "r02",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "event",
+   "start": "18:40",
+   "label": "Red folder delivered, signed D. Brooks",
+   "ref": "E10",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E10"
+   }
+  },
+  {
+   "id": "r03",
+   "lane": "EL",
+   "kind": "recorded",
+   "type": "movement",
+   "start": "19:08",
+   "label": "Leaves Halden Tower",
+   "ref": "E07",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E07"
+   }
+  },
+  {
+   "id": "r04",
+   "lane": "MA",
+   "kind": "recorded",
+   "type": "sighting",
+   "start": "20:02",
+   "end": "20:41",
+   "label": "In Halden Tower (visitor pass)",
+   "ref": "E07",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E07"
+   }
+  },
+  {
+   "id": "r05",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "message",
+   "start": "20:31",
+   "label": "Invitation sent from apartment 38 guest Wi-Fi",
+   "ref": "E08",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E08"
+   }
+  },
+  {
+   "id": "r06",
+   "lane": "DA",
+   "kind": "recorded",
+   "type": "movement",
+   "start": "20:47",
+   "label": "Exits the lobby, card 0112",
+   "ref": "E07",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E07"
+   }
+  },
+  {
+   "id": "r07",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "movement",
+   "start": "21:02",
+   "end": "22:21",
+   "label": "Spare card 0007: service door in, then out",
+   "ref": "E07",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E07"
+   },
+   "laneIf": {
+    "when": {
+     "evidence": "E21"
+    },
+    "lane": "DA",
+    "label": "Daniel's card 0007: service door in, then out"
+   }
+  },
+  {
+   "id": "r08",
+   "lane": "AC",
+   "kind": "recorded",
+   "type": "message",
+   "start": "21:04",
+   "label": "Replies to the auditor: 'He's just walked in'",
+   "ref": "E02",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E02"
+   }
+  },
+  {
+   "id": "r09",
+   "lane": "EL",
+   "kind": "recorded",
+   "type": "transaction",
+   "start": "21:05",
+   "end": "22:10",
+   "label": "Hotel Corvane with her lawyer",
+   "ref": "E14",
+   "loc": "corvane",
+   "requires": {
+    "evidence": "E14"
+   }
+  },
+  {
+   "id": "r10",
+   "lane": "MA",
+   "kind": "recorded",
+   "type": "sighting",
+   "start": "21:08",
+   "end": "23:20",
+   "label": "At headquarters (badge log)",
+   "ref": "E17",
+   "loc": "hq",
+   "requires": {
+    "evidence": "E17"
+   }
+  },
+  {
+   "id": "r11",
+   "lane": "SO",
+   "kind": "recorded",
+   "type": "sighting",
+   "start": "21:12",
+   "end": "21:34",
+   "label": "On camera in the lobby",
+   "ref": "E05",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E05"
+   }
+  },
+  {
+   "id": "r12",
+   "lane": "RO",
+   "kind": "recorded",
+   "type": "call",
+   "start": "20:55",
+   "end": "21:50",
+   "label": "Video call with her sister",
+   "ref": "E06",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E06"
+   }
+  },
+  {
+   "id": "r13",
+   "lane": "AC",
+   "kind": "recorded",
+   "type": "event",
+   "start": "21:29",
+   "label": "Attacked by now at the latest (handset analysis)",
+   "ref": "E12",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E12"
+   }
+  },
+  {
+   "id": "r14",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "event",
+   "start": "21:52",
+   "label": "'Marcus 21:00' entry created on the office workstation",
+   "ref": "E09",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E09"
+   }
+  },
+  {
+   "id": "r15",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "event",
+   "start": "21:55",
+   "end": "23:30",
+   "label": "Heavy rain",
+   "ref": "E13",
+   "requires": {
+    "evidence": "E13"
+   }
+  },
+  {
+   "id": "r16",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "call",
+   "start": "22:14",
+   "label": "Desk phone calls Daniel's mobile, answered via cell HT-38",
+   "ref": "E01",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E01"
+   }
+  },
+  {
+   "id": "r17",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "event",
+   "start": "22:14",
+   "label": "Dictation played on tablet CR-T-114",
+   "ref": "E16",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E16"
+   }
+  },
+  {
+   "id": "r18",
+   "lane": "EL",
+   "kind": "recorded",
+   "type": "movement",
+   "start": "22:35",
+   "label": "Badges into Halden Tower",
+   "ref": "E07",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E07"
+   }
+  },
+  {
+   "id": "r19",
+   "lane": "EL",
+   "kind": "recorded",
+   "type": "event",
+   "start": "22:48",
+   "label": "Finds Adrian",
+   "ref": null,
+   "loc": "halden"
+  },
+  {
+   "id": "r20",
+   "lane": "REC",
+   "kind": "recorded",
+   "type": "call",
+   "start": "22:51",
+   "label": "Emergency call",
+   "ref": null,
+   "loc": "halden"
+  },
+  {
+   "id": "c01",
+   "lane": "EL",
+   "kind": "claimed",
+   "type": "movement",
+   "start": "19:08",
+   "end": "22:30",
+   "label": "At the opera until the final curtain",
+   "ref": "S_EL_OPERA",
+   "loc": "meridian",
+   "requires": {
+    "statement": "S_EL_OPERA"
+   }
+  },
+  {
+   "id": "c02",
+   "lane": "MA",
+   "kind": "claimed",
+   "type": "sighting",
+   "start": "18:00",
+   "end": "23:20",
+   "label": "At headquarters all evening",
+   "ref": "S_MA_HQ",
+   "loc": "hq",
+   "requires": {
+    "statement": "S_MA_HQ"
+   }
+  },
+  {
+   "id": "c04",
+   "lane": "DA",
+   "kind": "claimed",
+   "type": "movement",
+   "start": "20:47",
+   "end": "21:20",
+   "label": "Walks to the station in heavy rain, train home",
+   "ref": "S_DA_SOAKED",
+   "loc": "station",
+   "requires": {
+    "statement": "S_DA_SOAKED"
+   }
+  },
+  {
+   "id": "c05",
+   "lane": "DA",
+   "kind": "claimed",
+   "type": "sighting",
+   "start": "21:20",
+   "end": "23:30",
+   "label": "At home in Eastmoor",
+   "ref": "S_DA_HOME",
+   "loc": "eastmoor",
+   "requires": {
+    "statement": "S_DA_HOME"
+   }
+  },
+  {
+   "id": "c06",
+   "lane": "DA",
+   "kind": "claimed",
+   "type": "call",
+   "start": "22:14",
+   "label": "Takes Adrian's call",
+   "ref": "S_DA_CALLED",
+   "loc": "eastmoor",
+   "requires": {
+    "statement": "S_DA_CALLED"
+   }
+  },
+  {
+   "id": "c07",
+   "lane": "AC",
+   "kind": "claimed",
+   "type": "event",
+   "start": "21:00",
+   "label": "Meeting with Marcus (calendar)",
+   "ref": "E09",
+   "loc": "halden",
+   "requires": {
+    "evidence": "E09"
+   }
+  },
+  {
+   "id": "c08",
+   "lane": "SO",
+   "kind": "claimed",
+   "type": "sighting",
+   "start": "18:00",
+   "end": "23:30",
+   "label": "Never inside Halden Tower",
+   "ref": "S_SO_NEVER",
+   "requires": {
+    "statement": "S_SO_NEVER"
+   }
+  },
+  {
+   "id": "c09",
+   "lane": "RO",
+   "kind": "claimed",
+   "type": "sighting",
+   "start": "22:15",
+   "label": "Hears Adrian speaking",
+   "ref": "S_RO_VOICE",
+   "loc": "halden",
+   "requires": {
+    "statement": "S_RO_VOICE"
+   }
+  }
+ ]
+}

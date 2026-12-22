@@ -1,0 +1,44 @@
+/* CASEFILE — timeline analysis */
+.tl-toolbar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-bottom: .9rem; }
+.tl-legend { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .8rem; color: var(--silver); }
+.tl-legend span { display: inline-flex; align-items: center; gap: .35rem; }
+.tl-legend i { width: 18px; height: 10px; border-radius: 3px; display: inline-block; }
+.tl-legend .lc { border: 1.5px dashed var(--amber); }
+.tl-legend .lr { background: var(--blue); }
+.tl-legend .lx { background: var(--red); }
+.tl-scroll { overflow-x: auto; overflow-y: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--charcoal); }
+.tl-grid { position: relative; min-width: 1500px; padding-bottom: .5rem; }
+.tl-axis { position: relative; height: 34px; margin-left: 120px; border-bottom: 1px solid var(--line); }
+.tl-tick { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line); font-family: var(--font-mono); font-size: .72rem; color: var(--silver); padding: 8px 0 0 4px; }
+.tl-lane { position: relative; display: flex; min-height: 64px; border-bottom: 1px solid rgba(44,50,61,.6); }
+.tl-lane-label { position: sticky; left: 0; z-index: 3; width: 120px; flex: none; padding: .5rem .7rem; background: var(--charcoal); border-right: 1px solid var(--line); font-weight: 600; font-size: .88rem; display: flex; align-items: center; gap: .45rem; }
+.tl-lane-label img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; object-position: top; }
+.tl-track { position: relative; flex: 1; }
+.tl-gridline { position: absolute; top: 0; bottom: 0; border-left: 1px dashed rgba(44,50,61,.55); pointer-events: none; }
+.tl-entry { position: absolute; top: 9px; height: 46px; min-width: 44px; border-radius: 6px; padding: 3px 7px; font-size: .74rem; line-height: 1.25; overflow: hidden; cursor: pointer; text-align: left; color: var(--offwhite); display: flex; flex-direction: column; justify-content: center; }
+.tl-entry .te-time { font-family: var(--font-mono); font-size: .68rem; opacity: .85; }
+.tl-entry .te-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tl-entry.recorded { background: rgba(99,126,170,.32); border: 1px solid var(--blue); }
+.tl-entry.claimed { background: rgba(213,164,75,.1); border: 1.5px dashed var(--amber); }
+.tl-entry.point { width: 44px; }
+.tl-entry[aria-pressed="true"] { outline: 2px solid #fff; outline-offset: 1px; z-index: 4; }
+.tl-entry.conflict { border-color: var(--red) !important; background: rgba(196,59,66,.28) !important; border-style: solid !important; }
+.tl-entry.auto-hl { box-shadow: 0 0 0 2px rgba(196,59,66,.7), 0 0 14px rgba(196,59,66,.4); }
+.tl-entry.dim { opacity: .25; }
+.tl-entry.stacked-1 { top: 2px; height: 28px; }
+.tl-entry.stacked-2 { top: 33px; height: 28px; }
+.tl-panel { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, 1fr); gap: 1rem; margin-top: 1rem; }
+@media (max-width: 900px) { .tl-panel { grid-template-columns: 1fr; } }
+table.rec.travel-table td, table.rec.travel-table th { white-space: normal; }
+.tl-panel > * { min-width: 0; }
+.test-result { margin-top: .6rem; }
+/* Vertical timeline on small screens */
+.tl-vertical { display: grid; gap: .45rem; }
+.tl-v-hour { font-family: var(--font-mono); font-size: .78rem; color: var(--red-text); margin: .6rem 0 .1rem; letter-spacing: .1em; }
+.tl-v-entry { display: grid; grid-template-columns: 58px 1fr; gap: .6rem; text-align: left; width: 100%; min-height: var(--touch); padding: .5rem .65rem; border-radius: 8px; cursor: pointer; color: var(--offwhite); font-size: .88rem; }
+.tl-v-entry .tv-time { font-family: var(--font-mono); font-size: .76rem; color: var(--silver); }
+.tl-v-entry .tv-lane { font-size: .72rem; color: var(--silver); text-transform: uppercase; letter-spacing: .08em; }
+.tl-v-entry.recorded { background: rgba(99,126,170,.18); border: 1px solid var(--blue); }
+.tl-v-entry.claimed { background: rgba(213,164,75,.06); border: 1.5px dashed var(--amber); }
+.tl-v-entry[aria-pressed="true"] { outline: 2px solid #fff; }
+.tl-v-entry.conflict { border-color: var(--red) !important; border-style: solid !important; }

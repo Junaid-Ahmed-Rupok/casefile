@@ -1,0 +1,27 @@
+{
+ "fallback": "File the report: name the culprit, the motive and your proof.",
+ "steps": [
+  {
+   "id": "window",
+   "done": {
+    "evidence": "T01"
+   },
+   "levels": [
+    "Start with the window itself.",
+    "Select the broken window in the scene.",
+    "The window hotspot gives you a photograph of where the glass fell."
+   ]
+  },
+  {
+   "id": "x1",
+   "done": {
+    "contradiction": "X1"
+   },
+   "levels": [
+    "Where the glass lands tells you which side the blow came from.",
+    "Challenge Otto's statement about the street.",
+    "Challenge Otto's claim that it was smashed from the street with the photograph of the window."
+   ]
+  }
+ ]
+}

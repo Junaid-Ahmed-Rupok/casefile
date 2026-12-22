@@ -1,0 +1,819 @@
+{
+ "items": [
+  {
+   "id": "E01",
+   "title": "Desk-phone call record",
+   "category": "digital",
+   "people": [
+    "DA"
+   ],
+   "related": [
+    "E06",
+    "E12",
+    "E16"
+   ],
+   "visual": "assets/images/ev-e01.svg",
+   "location": "Varnholt Telecom, office line 38-01",
+   "foundAt": "Requested 23:20",
+   "summary": "The 22:14 call from Adrian's desk phone to Daniel's mobile.",
+   "transcript": {
+    "easy": "VARNHOLT TELECOM · CALL DETAIL RECORD\nLine: Halden Tower 38, office desk phone (ext. 38-01)\nDate: Thursday 14 November 2024\n\nTime       Number called               Duration   Answered via\n22:14:06   07700 900417 (D. Brooks)    00:48      {{Cell HT-38}}\n\n{{Cell HT-38 is the indoor small cell inside Halden Tower, floors 36 to 40.}}\nDaniel's mobile answered through a cell inside this building.",
+    "normal": "VARNHOLT TELECOM · CALL DETAIL RECORD\nLine: Halden Tower 38, office desk phone (ext. 38-01)\nDate: Thursday 14 November 2024\n\nTime       Number called               Duration   Answered via\n22:14:06   07700 900417 (D. Brooks)    00:48      Cell HT-38\n\nCell HT-38: Halden Tower indoor small cell, floors 36 to 40.",
+    "hard": "CDR/VT/20241114/38-01\nORIG=38-01 TERM=+447700900417 TS=221406 DUR=0048 DIR=O STAT=ANS TCELL=HT-38\nSUBSCR(TERM)=BROOKS D / CONTRACT MOBILE\n-- see code reference: TCELL"
+   }
+  },
+  {
+   "id": "E02",
+   "title": "Auditor email thread",
+   "category": "digital",
+   "people": [
+    "DA",
+    "MA"
+   ],
+   "related": [
+    "E03",
+    "E10",
+    "E15"
+   ],
+   "visual": "assets/images/ev-e02.svg",
+   "location": "Adrian's mail account, via Pell & Ward",
+   "foundAt": "Supplied by the auditor",
+   "summary": "The auditor's warning about device CR-T-114, and Adrian's reply at 21:04.",
+   "transcript": {
+    "easy": "From: Hana Okafor, Pell & Ward Forensic Audit\nTo: Adrian Cole\nSent: Thursday 14 November 2024, 18:05\nSubject: Northlight: preliminary findings\n\nAdrian,\nAll eleven Northlight approvals carry Marcus Reed's credentials, but none came from his laptop. {{Every one was made from company device CR-T-114.}} Someone is using his name, not his hands.\nThe printed audit is on its way by courier and should reach you by 18:40. Please don't discuss it with anyone until we've spoken.\nHana\n\nFrom: Adrian Cole\nSent: Thursday 14 November 2024, {{21:04}}\nHe's just walked in. I'll call you tomorrow.",
+    "normal": "From: Hana Okafor, Pell & Ward Forensic Audit\nTo: Adrian Cole\nSent: Thursday 14 November 2024, 18:05\nSubject: Northlight: preliminary findings\n\nAdrian,\nAll eleven Northlight approvals carry Marcus Reed's credentials, but none came from his laptop. Every one was made from company device CR-T-114. Someone is using his name, not his hands.\nThe printed audit is on its way by courier and should reach you by 18:40. Please don't discuss it with anyone until we've spoken.\nHana\n\nFrom: Adrian Cole\nSent: Thursday 14 November 2024, 21:04\nHe's just walked in. I'll call you tomorrow.",
+    "hard": "Message-ID: <pw-4471@pellward.example>\nDate: Thu, 14 Nov 2024 18:05:12\nFrom: h.okafor@pellward.example  To: a.cole@cole-reed.example\nSubject: Northlight: preliminary findings\nX-PW-Ref: approvals=11 cred=mreed src_device=CR-T-114 (11/11)\nBody: \"...name, not his hands. Printed audit by courier ETA 18:40...\"\n\nMessage-ID: <ac-9902@cole-reed.example>\nDate: Thu, 14 Nov 2024 21:04:37\nFrom: a.cole@cole-reed.example  In-Reply-To: <pw-4471@pellward.example>\nBody: \"He's just walked in. I'll call you tomorrow.\""
+   },
+   "examine": [
+    {
+     "id": "x_device",
+     "label": "Look up device CR-T-114",
+     "reveals": [
+      "E15"
+     ],
+     "text": "You ask Cole-Reed IT who holds device CR-T-114. They send the asset register."
+    }
+   ]
+  },
+  {
+   "id": "E03",
+   "title": "Northlight transfers",
+   "category": "financial",
+   "people": [
+    "MA"
+   ],
+   "related": [
+    "E02",
+    "E11",
+    "E15"
+   ],
+   "visual": "assets/images/ev-e03.svg",
+   "location": "Cole-Reed payment system",
+   "foundAt": "Supplied by the auditor",
+   "summary": "Eleven payments to Northlight Consulting, approved under Marcus Reed's login.",
+   "transcript": {
+    "easy": "COLE-REED SYSTEMS · PAYMENTS TO NORTHLIGHT CONSULTING LTD\nApproved by user: {{mreed (Marcus Reed)}}\n\n16 Sep 2023   $184,000      12 Apr 2024   $226,000\n14 Nov 2023   $201,500      30 May 2024   $219,000\n11 Jan 2024   $230,000      18 Jul 2024   $242,500\n22 Feb 2024   $198,000      28 Aug 2024   $236,000\n                            02 Oct 2024   $244,000\n                            29 Oct 2024   $205,000\n                            08 Nov 2024   $226,000\nTotal: {{$2,412,000}} across eleven payments in 14 months.\nNorthlight Consulting: registered office is a mailbox at 9 Quay Lane.",
+    "normal": "COLE-REED SYSTEMS · PAYMENTS TO NORTHLIGHT CONSULTING LTD\nApproved by user: {{mreed (Marcus Reed)}}\n\n16 Sep 2023   $184,000      12 Apr 2024   $226,000\n14 Nov 2023   $201,500      30 May 2024   $219,000\n11 Jan 2024   $230,000      18 Jul 2024   $242,500\n22 Feb 2024   $198,000      28 Aug 2024   $236,000\n                            02 Oct 2024   $244,000\n                            29 Oct 2024   $205,000\n                            08 Nov 2024   $226,000\nTotal: {{$2,412,000}} across eleven payments in 14 months.\nNorthlight Consulting: registered office is a mailbox at 9 Quay Lane.",
+    "hard": "PAYRUN EXPORT vendor=NLC-0091 \"NORTHLIGHT CONSULTING LTD\"\nappr_user=mreed  n=11  sum=2412000.00 USD  first=2023-09-16 last=2024-11-08\nvendor_addr=\"PO BOX / 9 QUAY LANE\""
+   }
+  },
+  {
+   "id": "E04",
+   "title": "Indented note",
+   "category": "physical",
+   "people": [],
+   "related": [
+    "E02",
+    "E09",
+    "E15"
+   ],
+   "visual": "assets/images/ev-e04.svg",
+   "location": "Notepad on Adrian's desk",
+   "foundAt": "Scene search",
+   "summary": "Words pressed into the notepad from a torn-off page.",
+   "transcript": {
+    "easy": "Graphite rubbing of the notepad's top sheet. Adrian's handwriting:\n\n  \"N'light: M's name, {{not M's hands}}.\n   Ask about {{the tablet}}.\n   9:00\"",
+    "normal": "Graphite rubbing of the notepad's top sheet. Adrian's handwriting:\n\n  \"N'light: M's name, not M's hands.\n   Ask about the tablet.\n   9:00\"",
+    "hard": "Graphite rubbing of the notepad's top sheet. Adrian's handwriting:\n\n  \"N'light: M's name, not M's hands.\n   Ask about the tablet.\n   9:00\""
+   }
+  },
+  {
+   "id": "E05",
+   "title": "Lobby camera still, 21:20",
+   "category": "digital",
+   "people": [
+    "SO"
+   ],
+   "related": [
+    "E07",
+    "E08"
+   ],
+   "visual": "assets/images/ev-e05.svg",
+   "location": "Halden Tower lobby camera L2",
+   "foundAt": "Building security",
+   "summary": "A woman waits on the lobby sofa. Behind her, the service lift indicator.",
+   "transcript": {
+    "easy": "HALDEN TOWER · CAMERA L2 (LOBBY) · 14/11/2024 21:20:14\n\nA woman sits on the lobby sofa facing the entrance, coat on, phone in hand. Building security identifies her as {{Sophia Bennett}}.\nBehind her, the {{service lift indicator reads 38}}: the service lift is parked on the 38th floor.\nThe camera shows her seated from 21:12 to 21:34. She does not approach either lift.",
+    "normal": "HALDEN TOWER · CAMERA L2 (LOBBY) · 14/11/2024 21:20:14\n\nA woman sits on the lobby sofa facing the entrance, coat on, phone in hand. Building security identifies her as Sophia Bennett.\nBehind her, the service lift indicator reads 38.\nFootage shows her seated from 21:12 to 21:34. She does not approach either lift.",
+    "hard": "CAM=L2 TS=20241114T212014 FRAME=1 OF 1\nSUBJ1: F, seated, sofa B. ID (security desk) = BENNETT S\nBG: LS floor indicator = 38\nCLIP RANGE subj1 present: 211205-213358; no lift approach"
+   }
+  },
+  {
+   "id": "E06",
+   "title": "Rosa's statement",
+   "category": "testimonial",
+   "people": [
+    "RO"
+   ],
+   "related": [
+    "E01",
+    "E16"
+   ],
+   "visual": "assets/images/ev-e06.svg",
+   "location": "Taken at the scene",
+   "foundAt": "Statement taken 23:30",
+   "summary": "Rosa heard Adrian speaking at about 22:15. Her call log is attached.",
+   "transcript": {
+    "easy": "SIGNED STATEMENT · ROSA DELGADO · 14/11/2024, 23:30\n\n\"At {{about a quarter past ten}} I walked past the office door and I heard Mr Cole speaking, very clear: 'Daniel, push the Lisbon meeting to Friday, and cancel the car.' I did not knock. He does not like it when I knock during a call.\"\n\nATTACHED: Rosa's tablet call log\nVideo call to Inês Delgado (Porto): {{20:55 to 21:50}}, 55 minutes.",
+    "normal": "SIGNED STATEMENT · ROSA DELGADO · 14/11/2024, 23:30\n\n\"At about a quarter past ten I walked past the office door and I heard Mr Cole speaking, very clear: 'Daniel, push the Lisbon meeting to Friday, and cancel the car.' I did not knock. He does not like it when I knock during a call.\"\n\nATTACHED: Rosa's tablet call log\nVideo call to Inês Delgado (Porto): 20:55 to 21:50, 55 minutes.",
+    "hard": "STMT/VP/1114-07 DELGADO R. \"...walked past the office door after the kitchen was done and heard Mr Cole speaking: 'Daniel, push the Lisbon meeting to Friday, and cancel the car.'...\"\nATT: VIDEOCALL start=205502 end=215011 peer=DELGADO I. (PT)"
+   }
+  },
+  {
+   "id": "E07",
+   "title": "Building access log",
+   "category": "digital",
+   "people": [
+    "EL",
+    "MA",
+    "DA",
+    "SO"
+   ],
+   "related": [
+    "E05",
+    "E21",
+    "E14",
+    "E17"
+   ],
+   "visual": "assets/images/ev-e07.svg",
+   "location": "Halden Tower security office",
+   "foundAt": "Building security",
+   "summary": "Every door and lift movement at Halden Tower that evening.",
+   "transcript": {
+    "easy": "Halden Tower access control export, 14/11/2024, 18:00 to 23:30. Rows below. Lift journeys are logged by the credential that called the lift.",
+    "normal": "Halden Tower access control export, 14/11/2024, 18:00 to 23:30. Lift journeys are logged by the credential that called the lift.",
+    "hard": "ACX EXPORT site=HALDEN 20241114 1800-2330. Codes: see reference."
+   },
+   "codes": {
+    "LOBBY": "D01",
+    "SERVICE": "D04",
+    "LIFT A": "LA",
+    "LIFT S": "LS",
+    "IN": "I",
+    "OUT": "O"
+   },
+   "columns": [
+    "Time",
+    "Point",
+    "Credential",
+    "Holder",
+    "Event"
+   ],
+   "rows": [
+    {
+     "t": "18:10",
+     "point": "LOBBY",
+     "cred": "0145",
+     "who": "Resident, apt 30",
+     "ev": "OUT",
+     "level": "hard"
+    },
+    {
+     "t": "18:22",
+     "point": "LOBBY",
+     "cred": "0214",
+     "who": "Resident, apt 12",
+     "ev": "IN",
+     "level": "normal"
+    },
+    {
+     "t": "18:31",
+     "point": "LOBBY",
+     "cred": "0388",
+     "who": "Resident, apt 33",
+     "ev": "IN",
+     "level": "hard"
+    },
+    {
+     "t": "18:40",
+     "point": "LOBBY",
+     "cred": "V-221",
+     "who": "Visitor: Brightline Couriers (host apt 38)",
+     "ev": "IN",
+     "level": "key"
+    },
+    {
+     "t": "18:46",
+     "point": "LOBBY",
+     "cred": "V-221",
+     "who": "Visitor: Brightline Couriers",
+     "ev": "OUT",
+     "level": "key"
+    },
+    {
+     "t": "18:58",
+     "point": "LIFT A",
+     "cred": "0388",
+     "who": "Resident, apt 33",
+     "ev": "G → 33",
+     "level": "hard"
+    },
+    {
+     "t": "19:07",
+     "point": "LIFT A",
+     "cred": "0381",
+     "who": "Resident: E. Cole (apt 38)",
+     "ev": "38 → G",
+     "level": "hard"
+    },
+    {
+     "t": "19:08",
+     "point": "LOBBY",
+     "cred": "0381",
+     "who": "Resident: E. Cole (apt 38)",
+     "ev": "OUT",
+     "level": "key"
+    },
+    {
+     "t": "19:12",
+     "point": "LOBBY",
+     "cred": "0071",
+     "who": "Resident, apt 5",
+     "ev": "OUT",
+     "level": "hard"
+    },
+    {
+     "t": "19:31",
+     "point": "LOBBY",
+     "cred": "0090",
+     "who": "Resident, apt 21",
+     "ev": "OUT",
+     "level": "normal"
+    },
+    {
+     "t": "19:40",
+     "point": "LOBBY",
+     "cred": "0071",
+     "who": "Resident, apt 5",
+     "ev": "IN",
+     "level": "hard"
+    },
+    {
+     "t": "19:45",
+     "point": "LOBBY",
+     "cred": "V-223",
+     "who": "Visitor: food delivery (host apt 17)",
+     "ev": "IN",
+     "level": "normal"
+    },
+    {
+     "t": "19:53",
+     "point": "LOBBY",
+     "cred": "V-223",
+     "who": "Visitor: food delivery",
+     "ev": "OUT",
+     "level": "normal"
+    },
+    {
+     "t": "20:02",
+     "point": "LOBBY",
+     "cred": "V-224",
+     "who": "Visitor: M. Reed (host apt 38)",
+     "ev": "IN",
+     "level": "key"
+    },
+    {
+     "t": "20:03",
+     "point": "LIFT A",
+     "cred": "V-224",
+     "who": "Visitor: M. Reed",
+     "ev": "G → 38",
+     "level": "key"
+    },
+    {
+     "t": "20:15",
+     "point": "LOBBY",
+     "cred": "0145",
+     "who": "Resident, apt 30",
+     "ev": "IN",
+     "level": "hard"
+    },
+    {
+     "t": "20:26",
+     "point": "LIFT A",
+     "cred": "0145",
+     "who": "Resident, apt 30",
+     "ev": "G → 30",
+     "level": "hard"
+    },
+    {
+     "t": "20:40",
+     "point": "LIFT A",
+     "cred": "V-224",
+     "who": "Visitor: M. Reed",
+     "ev": "38 → G",
+     "level": "key"
+    },
+    {
+     "t": "20:41",
+     "point": "LOBBY",
+     "cred": "V-224",
+     "who": "Visitor: M. Reed",
+     "ev": "OUT",
+     "level": "key"
+    },
+    {
+     "t": "20:46",
+     "point": "LIFT A",
+     "cred": "0112",
+     "who": "Staff: D. Brooks (apt 38)",
+     "ev": "38 → G",
+     "level": "key"
+    },
+    {
+     "t": "20:47",
+     "point": "LOBBY",
+     "cred": "0112",
+     "who": "Staff: D. Brooks (apt 38)",
+     "ev": "OUT",
+     "level": "key"
+    },
+    {
+     "t": "20:58",
+     "point": "LOBBY",
+     "cred": "0090",
+     "who": "Resident, apt 21",
+     "ev": "IN",
+     "level": "hard"
+    },
+    {
+     "t": "21:02",
+     "point": "SERVICE",
+     "cred": "0007",
+     "who": "Spare card (no holder on system)",
+     "ev": "IN",
+     "level": "key"
+    },
+    {
+     "t": "21:03",
+     "point": "LIFT S",
+     "cred": "0007",
+     "who": "Spare card",
+     "ev": "G → 38",
+     "level": "key"
+    },
+    {
+     "t": "21:12",
+     "point": "LOBBY",
+     "cred": "V-226",
+     "who": "Visitor: S. Bennett (no host, lobby only)",
+     "ev": "IN",
+     "level": "key"
+    },
+    {
+     "t": "21:21",
+     "point": "LIFT A",
+     "cred": "0071",
+     "who": "Resident, apt 5",
+     "ev": "G → 5",
+     "level": "hard"
+    },
+    {
+     "t": "21:34",
+     "point": "LOBBY",
+     "cred": "V-226",
+     "who": "Visitor: S. Bennett",
+     "ev": "OUT",
+     "level": "key"
+    },
+    {
+     "t": "21:40",
+     "point": "LOBBY",
+     "cred": "0333",
+     "who": "Resident, apt 29",
+     "ev": "IN",
+     "level": "normal"
+    },
+    {
+     "t": "21:47",
+     "point": "LOBBY",
+     "cred": "0388",
+     "who": "Resident, apt 33",
+     "ev": "OUT",
+     "level": "hard"
+    },
+    {
+     "t": "22:05",
+     "point": "LOBBY",
+     "cred": "0512",
+     "who": "Resident, apt 7",
+     "ev": "OUT",
+     "level": "normal"
+    },
+    {
+     "t": "22:12",
+     "point": "LOBBY",
+     "cred": "0214",
+     "who": "Resident, apt 12",
+     "ev": "OUT",
+     "level": "hard"
+    },
+    {
+     "t": "22:20",
+     "point": "LIFT S",
+     "cred": "0007",
+     "who": "Spare card",
+     "ev": "38 → G",
+     "level": "key"
+    },
+    {
+     "t": "22:21",
+     "point": "SERVICE",
+     "cred": "0007",
+     "who": "Spare card",
+     "ev": "OUT",
+     "level": "key"
+    },
+    {
+     "t": "22:35",
+     "point": "LOBBY",
+     "cred": "0381",
+     "who": "Resident: E. Cole (apt 38)",
+     "ev": "IN",
+     "level": "key"
+    },
+    {
+     "t": "22:36",
+     "point": "LIFT A",
+     "cred": "0381",
+     "who": "Resident: E. Cole",
+     "ev": "G → 38",
+     "level": "key"
+    },
+    {
+     "t": "22:44",
+     "point": "LOBBY",
+     "cred": "0388",
+     "who": "Resident, apt 33",
+     "ev": "IN",
+     "level": "hard"
+    },
+    {
+     "t": "23:04",
+     "point": "LOBBY",
+     "cred": "OVR",
+     "who": "Varnholt Police (emergency override)",
+     "ev": "IN",
+     "level": "key"
+    },
+    {
+     "t": "23:10",
+     "point": "LIFT A",
+     "cred": "0333",
+     "who": "Resident, apt 29",
+     "ev": "29 → G",
+     "level": "hard"
+    }
+   ],
+   "examine": [
+    {
+     "id": "x_card0007",
+     "label": "Trace spare card 0007",
+     "reveals": [
+      "E21"
+     ],
+     "text": "Card 0007 has no holder on the access system. The concierge checks the paper key register."
+    }
+   ]
+  },
+  {
+   "id": "E08",
+   "title": "Anonymous message to Sophia",
+   "category": "digital",
+   "people": [
+    "SO"
+   ],
+   "related": [
+    "E05",
+    "E11",
+    "E15"
+   ],
+   "visual": "assets/images/ev-e08.svg",
+   "location": "Sophia Bennett's inbox",
+   "foundAt": "Handed over by Sophia",
+   "summary": "The invitation that brought Sophia to the lobby.",
+   "transcript": {
+    "easy": "From: northlight.truth (burner address)\nTo: Sophia Bennett\nSent: Thursday 14 November 2024, {{20:31}}\nNetwork origin (mail headers): {{HALDEN-38-GUEST}}, the guest Wi-Fi of apartment 38, Halden Tower\n\n\"You want Reed? He'll be at Halden Tower tonight. Wait in the lobby from 21:15. Don't go up. Don't call anyone. I'll come down.\"",
+    "normal": "From: northlight.truth (burner address)\nTo: Sophia Bennett\nSent: Thursday 14 November 2024, 20:31\nNetwork origin (mail headers): HALDEN-38-GUEST\n\n\"You want Reed? He'll be at Halden Tower tonight. Wait in the lobby from 21:15. Don't go up. Don't call anyone. I'll come down.\"",
+    "hard": "Received: from [HALDEN-38-GUEST 10.38.0.27] Thu, 14 Nov 2024 20:31:44\nFrom: northlight.truth@burnmail.example  To: s.bennett@ledger.example\nBody: \"You want Reed? ... Wait in the lobby from 21:15. Don't go up...\""
+   }
+  },
+  {
+   "id": "E09",
+   "title": "Adrian's calendar",
+   "category": "digital",
+   "people": [
+    "MA",
+    "DA"
+   ],
+   "related": [
+    "E04",
+    "E12",
+    "E17",
+    "E16"
+   ],
+   "visual": "assets/images/ev-e09.svg",
+   "location": "Adrian's office workstation",
+   "foundAt": "Scene search",
+   "summary": "A 21:00 meeting with Marcus, and the Lisbon trip.",
+   "transcript": {
+    "easy": "CALENDAR · ADRIAN COLE\n\nThursday 14 November 2024\n09:30  Board prep (Daniel)\n14:00  Aldane Group call (cancelled)\n21:00  Marcus: final conversation\n       {{Created 14 Nov 2024 at 21:52 on ADRIAN-WS, the office workstation}}\n\nFriday 22 November 2024\n10:00  Lisbon: Atlântico Partners\n       {{Moved from Monday 18 November on 13 Nov 2024}}, by A. Cole (mobile)",
+    "normal": "CALENDAR · ADRIAN COLE\n\nThursday 14 November 2024\n09:30  Board prep (Daniel)\n14:00  Aldane Group call (cancelled)\n21:00  Marcus: final conversation\n       Created 14 Nov 2024, 21:52, on ADRIAN-WS (office workstation)\n\nFriday 22 November 2024\n10:00  Lisbon: Atlântico Partners\n       Moved from Monday 18 November on 13 Nov 2024, by A. Cole (mobile)",
+    "hard": "EVT 7781 \"Marcus: final conversation\" start=20241114T2100 crt=20241114T215210 src=ADRIAN-WS\nEVT 7690 \"Lisbon: Atlântico Partners\" start=20241122T1000 mod=20241113T162012 src=ACOLE-MOB prev_start=20241118T1000"
+   }
+  },
+  {
+   "id": "E10",
+   "title": "Courier receipt",
+   "category": "physical",
+   "people": [
+    "DA"
+   ],
+   "related": [
+    "E02",
+    "E03"
+   ],
+   "visual": "assets/images/ev-e10.svg",
+   "location": "Clipped to the empty in-tray",
+   "foundAt": "Scene search",
+   "summary": "A red audit folder arrived at 18:40. It is missing.",
+   "transcript": {
+    "easy": "BRIGHTLINE COURIERS · PROOF OF DELIVERY\nDate: 14/11/2024   Time: 18:40\nItem: 1 × sealed {{red document folder}}\nSender: Pell & Ward Forensic Audit\nRecipient: A. Cole, Halden Tower apt 38\nReceived and signed: {{D. Brooks}}\n\nThe folder is not in the office or anywhere in the apartment.",
+    "normal": "BRIGHTLINE COURIERS · PROOF OF DELIVERY\nDate: 14/11/2024   Time: 18:40\nItem: 1 × sealed red document folder\nSender: Pell & Ward Forensic Audit\nRecipient: A. Cole, Halden Tower apt 38\nReceived and signed: D. Brooks\n\nThe folder is not in the office or anywhere in the apartment.",
+    "hard": "BRIGHTLINE COURIERS · PROOF OF DELIVERY\nDate: 14/11/2024   Time: 18:40\nItem: 1 × sealed red document folder\nSender: Pell & Ward Forensic Audit\nRecipient: A. Cole, Halden Tower apt 38\nReceived and signed: D. Brooks\n\nThe folder is not in the office or anywhere in the apartment."
+   },
+   "examine": [
+    {
+     "id": "x_sender",
+     "label": "Contact the sender, Pell & Ward",
+     "reveals": [
+      "E02",
+      "E03"
+     ],
+     "text": "Hana Okafor at Pell & Ward sends her email thread with Adrian and the payment records behind the audit."
+    }
+   ]
+  },
+  {
+   "id": "E11",
+   "title": "Photograph of Marcus with Northlight's \"director\"",
+   "category": "digital",
+   "people": [
+    "MA",
+    "SO"
+   ],
+   "related": [
+    "E08",
+    "E03"
+   ],
+   "visual": "assets/images/ev-e11.svg",
+   "location": "Sophia Bennett's files",
+   "foundAt": "Handed over by Sophia",
+   "summary": "A photo sent to Sophia to tie Marcus to Northlight.",
+   "transcript": {
+    "easy": "Photo sent anonymously to Sophia Bennett on 2 November 2024. Caption supplied by the sender: \"Reed with Northlight's director.\"\n\nFILE METADATA\nCaptured: {{9 June 2022}}, 15:42\nLocation tag: {{Varnholt Tech Summit, public exhibition hall B}}\nThe other man wears a summit volunteer lanyard.",
+    "normal": "Photo sent anonymously to Sophia Bennett on 2 November 2024. Caption supplied by the sender: \"Reed with Northlight's director.\"\n\nFILE METADATA\nCaptured: 9 June 2022, 15:42\nLocation tag: Varnholt Tech Summit, public exhibition hall B",
+    "hard": "IMG_4410.jpg EXIF DateTimeOriginal=2022:06:09 15:42:10 GPS=VTS_HALL_B\nsender caption=\"Reed with Northlight's director\" recv=2024-11-02"
+   }
+  },
+  {
+   "id": "E12",
+   "title": "Handset blood analysis",
+   "category": "forensic",
+   "people": [],
+   "related": [
+    "E01",
+    "E18",
+    "E09"
+   ],
+   "visual": "assets/images/ev-e12.svg",
+   "location": "Varnholt Forensic Science Unit",
+   "foundAt": "Lab report, 00:40",
+   "summary": "When the desk phone was first lifted, compared with the attack.",
+   "transcript": {
+    "easy": "VARNHOLT FORENSIC SCIENCE UNIT · ITEM 12: DESK TELEPHONE HANDSET\n\nBlood on the handset was transferred by a hand that touched blood which had already partly dried.\nFinding: {{the handset was first lifted at least 45 minutes after the attack.}}\n\nNote for investigators: the only call on this handset that evening was placed at 22:14. {{Lifted at 22:14 means the attack happened by 21:29 at the latest.}}",
+    "normal": "VARNHOLT FORENSIC SCIENCE UNIT · ITEM 12: DESK TELEPHONE HANDSET\n\nBlood on the handset was transferred by a hand that touched blood which had already partly dried.\nFinding: the handset was first lifted at least 45 minutes after the attack.",
+    "hard": "VFSU/24/1114/12 HANDSET\nTransfer pattern: T-3 (see reference). Interval injury→first contact ≥ 45 min.\nNo earlier contact marks."
+   }
+  },
+  {
+   "id": "E13",
+   "title": "Weather station record",
+   "category": "environmental",
+   "people": [
+    "DA"
+   ],
+   "related": [
+    "E01"
+   ],
+   "visual": "assets/images/ev-e13.svg",
+   "location": "Varnholt Harbour weather station",
+   "foundAt": "Requested from the harbour office",
+   "summary": "Rainfall over the city that evening.",
+   "transcript": {
+    "easy": "VARNHOLT HARBOUR WEATHER STATION · 14 NOVEMBER 2024\n\n18:00 to 21:54   {{Dry. No rainfall recorded.}}\n{{21:55}}            Heavy rain begins, 14 mm per hour\n21:55 to 01:30   Heavy rain continues",
+    "normal": "VARNHOLT HARBOUR WEATHER STATION · 14 NOVEMBER 2024\n\n18:00 to 21:54   {{Dry. No rainfall recorded.}}\n{{21:55}}            Heavy rain begins, 14 mm per hour\n21:55 to 01:30   Heavy rain continues",
+    "hard": "STN=VHB 20241114\n1800-2154 RR=0.0\n2155 RR=14.2\n2200-0130 RR=11.8-15.0"
+   }
+  },
+  {
+   "id": "E14",
+   "title": "Hotel Corvane receipt",
+   "category": "financial",
+   "people": [
+    "EL"
+   ],
+   "related": [
+    "E07"
+   ],
+   "visual": "assets/images/ev-e14.svg",
+   "location": "Handed over by Eleanor Cole",
+   "foundAt": "Produced during questioning",
+   "summary": "Eleanor and her lawyer at the Hotel Corvane.",
+   "transcript": {
+    "easy": "HOTEL CORVANE · LANTERN BAR · TABLE 6\nOpened {{21:05}} · Closed {{22:10}}\nGuests: E. Cole; I. Varga (Varga & Holm, family law)\n2 sparkling water, 1 pot of Assam tea\nPaid by card: E. Cole, 22:10",
+    "normal": "HOTEL CORVANE · LANTERN BAR · TABLE 6\nOpened {{21:05}} · Closed {{22:10}}\nGuests: E. Cole; I. Varga (Varga & Holm, family law)\n2 sparkling water, 1 pot of Assam tea\nPaid by card: E. Cole, 22:10",
+    "hard": "HOTEL CORVANE · LANTERN BAR · TABLE 6\nOpened {{21:05}} · Closed {{22:10}}\nGuests: E. Cole; I. Varga (Varga & Holm, family law)\n2 sparkling water, 1 pot of Assam tea\nPaid by card: E. Cole, 22:10"
+   }
+  },
+  {
+   "id": "E15",
+   "title": "Company asset register",
+   "category": "physical",
+   "people": [
+    "DA"
+   ],
+   "related": [
+    "E02",
+    "E16"
+   ],
+   "visual": "assets/images/ev-e15.svg",
+   "location": "Cole-Reed IT department",
+   "foundAt": "Supplied by Cole-Reed IT",
+   "summary": "Who holds tablet CR-T-114.",
+   "transcript": {
+    "easy": "COLE-REED SYSTEMS · IT ASSET REGISTER (EXTRACT)\n\nAsset:       CR-T-114 (tablet)\nAssigned to: {{Daniel Brooks}}, Personal Assistant to the CEO\nSince:       4 March 2022\nStatus:      Active",
+    "normal": "COLE-REED SYSTEMS · IT ASSET REGISTER (EXTRACT)\n\nAsset:       CR-T-114 (tablet)\nAssigned to: {{Daniel Brooks}}, Personal Assistant to the CEO\nSince:       4 March 2022\nStatus:      Active",
+    "hard": "COLE-REED SYSTEMS · IT ASSET REGISTER (EXTRACT)\n\nAsset:       CR-T-114 (tablet)\nAssigned to: {{Daniel Brooks}}, Personal Assistant to the CEO\nSince:       4 March 2022\nStatus:      Active"
+   }
+  },
+  {
+   "id": "E16",
+   "title": "Dictation archive log",
+   "category": "digital",
+   "people": [
+    "RO",
+    "DA"
+   ],
+   "related": [
+    "E06",
+    "E01",
+    "E15"
+   ],
+   "visual": "assets/images/ev-e16.svg",
+   "location": "Cole-Reed dictation service",
+   "foundAt": "Searched with Rosa's exact words",
+   "summary": "A recording of Adrian's voice, and when it was last played.",
+   "transcript": {
+    "easy": "COLE-REED DICTATION SERVICE · ARCHIVE SEARCH\nSearch: \"push the Lisbon meeting to Friday\"\n\nRecording DICT-1112-1703\nRecorded: {{12 November 2024, 17:03}}, by A. Cole\nTranscript: \"Daniel, push the Lisbon meeting to Friday, and cancel the car.\"\n\nPlayback history\n{{14 November 2024, 22:14:09 to 22:14:52}} · device {{CR-T-114}} · output: speaker",
+    "normal": "COLE-REED DICTATION SERVICE · ARCHIVE SEARCH\nSearch: \"push the Lisbon meeting to Friday\"\n\nRecording DICT-1112-1703\nRecorded: {{12 November 2024, 17:03}}, by A. Cole\nTranscript: \"Daniel, push the Lisbon meeting to Friday, and cancel the car.\"\n\nPlayback history\n{{14 November 2024, 22:14:09 to 22:14:52}} · device {{CR-T-114}} · output: speaker",
+    "hard": "DICT ARCHIVE q=\"push the Lisbon meeting to Friday\" hits=1\nID=DICT-1112-1703 rec=20241112T170312 owner=ACOLE\ntxt=\"Daniel, push the Lisbon meeting to Friday, and cancel the car.\"\nPLAY 20241114T221409-221452 dev=CR-T-114 out=SPK"
+   }
+  },
+  {
+   "id": "E17",
+   "title": "Headquarters badge log",
+   "category": "digital",
+   "people": [
+    "MA"
+   ],
+   "related": [
+    "E07",
+    "E09"
+   ],
+   "visual": "assets/images/ev-e17.svg",
+   "location": "Cole-Reed HQ, Marrow Quay",
+   "foundAt": "Supplied by HQ security",
+   "summary": "When Marcus Reed entered and left headquarters.",
+   "transcript": {
+    "easy": "COLE-REED HQ, MARROW QUAY · BADGE LOG · 14/11/2024\nBadge 0004 (M. Reed)\n{{IN   21:08}}   Main entrance\nOUT  23:20   Main entrance\nNo other entries for badge 0004 between 18:00 and 21:08.",
+    "normal": "COLE-REED HQ, MARROW QUAY · BADGE LOG · 14/11/2024\nBadge 0004 (M. Reed)\n{{IN   21:08}}   Main entrance\nOUT  23:20   Main entrance\nNo other entries for badge 0004 between 18:00 and 21:08.",
+    "hard": "HQ-ACS bdg=0004 (REED M) 20241114\nI 210811 D-MAIN\nO 232002 D-MAIN"
+   }
+  },
+  {
+   "id": "E18",
+   "title": "Bronze award",
+   "category": "forensic",
+   "people": [],
+   "related": [
+    "E12"
+   ],
+   "visual": "assets/images/ev-e18.svg",
+   "location": "Office floor, beside the desk",
+   "foundAt": "Scene search",
+   "summary": "The weapon.",
+   "transcript": {
+    "easy": "Bronze statuette on a marble base, engraved \"Varnholt Innovator of the Year 2019 · Adrian Cole\".\nFound on the office floor beside the desk. Wiped clean: no fingerprints. Blood traces remain in the engraving.\nThe pathologist confirms the base matches the head wound.",
+    "normal": "Bronze statuette on a marble base, engraved \"Varnholt Innovator of the Year 2019 · Adrian Cole\".\nFound on the office floor beside the desk. Wiped clean: no fingerprints. Blood traces remain in the engraving.\nThe pathologist confirms the base matches the head wound.",
+    "hard": "Bronze statuette on a marble base, engraved \"Varnholt Innovator of the Year 2019 · Adrian Cole\".\nFound on the office floor beside the desk. Wiped clean: no fingerprints. Blood traces remain in the engraving.\nThe pathologist confirms the base matches the head wound."
+   }
+  },
+  {
+   "id": "E19",
+   "title": "Whisky glass",
+   "category": "forensic",
+   "people": [
+    "MA"
+   ],
+   "related": [
+    "E07"
+   ],
+   "visual": "assets/images/ev-e19.svg",
+   "location": "Side table, office",
+   "foundAt": "Scene search",
+   "summary": "A tumbler with Marcus Reed's fingerprints.",
+   "transcript": {
+    "easy": "Cut-glass tumbler on the side table, a finger of whisky left in it.\nFingerprints: {{Marcus Reed}}, right hand.\nThe whisky has dried to a ring at the rim consistent with being poured around {{20:15}}.",
+    "normal": "Cut-glass tumbler on the side table, a finger of whisky left in it.\nFingerprints: Marcus Reed, right hand.\nThe whisky has dried to a ring at the rim consistent with being poured early in the evening.",
+    "hard": "Cut-glass tumbler on the side table, a finger of whisky left in it.\nFingerprints: Marcus Reed, right hand.\nThe whisky has dried to a ring at the rim consistent with being poured early in the evening."
+   }
+  },
+  {
+   "id": "E20",
+   "title": "Life insurance policy",
+   "category": "financial",
+   "people": [
+    "EL"
+   ],
+   "related": [],
+   "visual": "assets/images/ev-e20.svg",
+   "location": "Adrian's desk drawer",
+   "foundAt": "Scene search",
+   "summary": "A $5 million policy on Adrian's life.",
+   "transcript": {
+    "easy": "MERIDIAN MUTUAL · LIFE POLICY 88-41207 · INSURED: ADRIAN COLE\nCover raised from $1,200,000 to $5,000,000 on 21 August 2024.\nBeneficiaries: Eleanor Cole 60%, Cole-Reed Systems 40%.\nFile note: {{increase required by Harbour Bank as a condition of the company loan}}.",
+    "normal": "MERIDIAN MUTUAL · LIFE POLICY 88-41207 · INSURED: ADRIAN COLE\nCover raised from $1,200,000 to $5,000,000 on 21 August 2024.\nBeneficiaries: Eleanor Cole 60%, Cole-Reed Systems 40%.\nFile note: increase required by Harbour Bank as a condition of the company loan.",
+    "hard": "MERIDIAN MUTUAL · LIFE POLICY 88-41207 · INSURED: ADRIAN COLE\nCover raised from $1,200,000 to $5,000,000 on 21 August 2024.\nBeneficiaries: Eleanor Cole 60%, Cole-Reed Systems 40%.\nFile note: increase required by Harbour Bank as a condition of the company loan."
+   }
+  },
+  {
+   "id": "E21",
+   "title": "Key register",
+   "category": "physical",
+   "people": [
+    "DA"
+   ],
+   "related": [
+    "E07"
+   ],
+   "visual": "assets/images/ev-e21.svg",
+   "location": "Halden Tower concierge desk",
+   "foundAt": "Concierge records",
+   "summary": "Who signed out spare card 0007.",
+   "transcript": {
+    "easy": "HALDEN TOWER · CONCIERGE KEY REGISTER\n\nSpare service card 0007\nSigned out: {{3 September 2024}}\nTo: {{D. Brooks}} (staff, apartment 38)\nReason: \"Own card faulty\"\nReturned: {{never}}",
+    "normal": "HALDEN TOWER · CONCIERGE KEY REGISTER\n\nSpare service card 0007\nSigned out: {{3 September 2024}}\nTo: {{D. Brooks}} (staff, apartment 38)\nReason: \"Own card faulty\"\nReturned: {{never}}",
+    "hard": "HALDEN TOWER · CONCIERGE KEY REGISTER\n\nSpare service card 0007\nSigned out: {{3 September 2024}}\nTo: {{D. Brooks}} (staff, apartment 38)\nReason: \"Own card faulty\"\nReturned: {{never}}"
+   }
+  },
+  {
+   "id": "E22",
+   "title": "Lawsuit letter to Sophia",
+   "category": "physical",
+   "people": [
+    "SO"
+   ],
+   "related": [],
+   "visual": "assets/images/ev-e22.svg",
+   "location": "Handed over by Sophia Bennett",
+   "foundAt": "Produced during questioning",
+   "summary": "Adrian's defamation claim against Sophia, and what followed.",
+   "transcript": {
+    "easy": "CARROW & FINCH, SOLICITORS FOR ADRIAN COLE\n2 September 2024: claim for defamation against Sophia Bennett over the Ledger article \"The Cole-Reed Machine\". Damages sought: $1.5 million.\n\n11 November 2024: {{offer to settle}} in exchange for a published correction. {{No damages sought.}} Offer open until 30 November.",
+    "normal": "CARROW & FINCH, SOLICITORS FOR ADRIAN COLE\n2 September 2024: claim for defamation against Sophia Bennett over the Ledger article \"The Cole-Reed Machine\". Damages sought: $1.5 million.\n\n11 November 2024: {{offer to settle}} in exchange for a published correction. {{No damages sought.}} Offer open until 30 November.",
+    "hard": "CARROW & FINCH, SOLICITORS FOR ADRIAN COLE\n2 September 2024: claim for defamation against Sophia Bennett over the Ledger article \"The Cole-Reed Machine\". Damages sought: $1.5 million.\n\n11 November 2024: {{offer to settle}} in exchange for a published correction. {{No damages sought.}} Offer open until 30 November."
+   }
+  }
+ ]
+}

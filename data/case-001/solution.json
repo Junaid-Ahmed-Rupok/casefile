@@ -1,0 +1,234 @@
+{
+ "culprit": "DA",
+ "motive": "M1",
+ "sequence": [
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "R5"
+ ],
+ "evidenceKey": [
+  "E01",
+  "E02",
+  "E10",
+  "E12",
+  "E13",
+  "E15",
+  "E16",
+  "E21"
+ ],
+ "testimonyKey": [
+  {
+   "statements": [
+    "S_RO_VOICE"
+   ],
+   "class": "mistaken",
+   "points": 5,
+   "label": "Rosa's account of hearing Adrian"
+  },
+  {
+   "statements": [
+    "S_DA_HOME",
+    "S_DA_SOAKED",
+    "S_DA_CALLED",
+    "S_DA_FOLDER",
+    "S_DA_CAL",
+    "S_DA_LEFT"
+   ],
+   "class": "deceptive",
+   "points": 5,
+   "label": "Daniel's account of the evening"
+  }
+ ],
+ "contradictionKey": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "points": {
+  "culprit": 20,
+  "motive": 15,
+  "sequencePer": 4,
+  "evidencePer": 4,
+  "evidenceMax": 20,
+  "contradictionPer": 3,
+  "contradictionMax": 15
+ },
+ "truth": "The last call was made after the victim could no longer speak.",
+ "exonerations": {
+  "EL": {
+   "text": "Eleanor Cole was at the Hotel Corvane with her lawyer from 21:05 to 22:10. Adrian was still writing emails at 21:04 and was attacked by 21:29. Eleanor did not come back into Halden Tower until 22:35.",
+   "evidence": [
+    "E14",
+    "E02",
+    "E12",
+    "E07"
+   ]
+  },
+  "MA": {
+   "text": "Marcus Reed left Halden Tower at 20:41 and badged in at headquarters, a 25-minute drive away, at 21:08. Adrian was still writing emails at 21:04, and the attack happened by 21:29.",
+   "evidence": [
+    "E07",
+    "E17",
+    "E02",
+    "E12"
+   ]
+  },
+  "SO": {
+   "text": "Sophia Bennett sat in the lobby on camera from 21:12 to 21:34, and no lift journey is logged on her pass. The only way to the 38th floor runs through those lifts.",
+   "evidence": [
+    "E05",
+    "E07"
+   ]
+  },
+  "RO": {
+   "text": "Rosa Delgado was on a video call with her sister in Porto from 20:55 to 21:50, which covers the whole window in which Adrian was attacked.",
+   "evidence": [
+    "E06",
+    "E12"
+   ]
+  }
+ },
+ "reconstruction": [
+  {
+   "time": "14 months before",
+   "text": "Daniel Brooks begins stealing from Cole-Reed through a shell company, Northlight Consulting, approving payments with Marcus Reed's credentials from his own tablet, CR-T-114. $2,412,000 in eleven payments. To prepare a scapegoat, he anonymously feeds Sophia Bennett material that points at Marcus."
+  },
+  {
+   "time": "18:05",
+   "text": "The auditor emails Adrian: the approvals carry Marcus's name, but every one came from device CR-T-114."
+  },
+  {
+   "time": "18:40",
+   "text": "The printed audit arrives in a red folder. Daniel signs for it."
+  },
+  {
+   "time": "19:08",
+   "text": "Eleanor leaves for the opera. At 20:50 she slips out to meet a divorce lawyer at the Hotel Corvane."
+  },
+  {
+   "time": "20:02 to 20:41",
+   "text": "Marcus visits and argues with Adrian over the sale. His glass stays behind."
+  },
+  {
+   "time": "20:31",
+   "text": "Using the apartment guest network, Daniel anonymously invites Sophia to wait in the lobby: a witness to put near the scene."
+  },
+  {
+   "time": "20:47",
+   "text": "Daniel leaves through the lobby, on camera and on the log. Adrian has told him to come back at nine."
+  },
+  {
+   "time": "21:02",
+   "text": "Daniel re-enters through the service door with spare card 0007, avoiding the lobby where Sophia will wait."
+  },
+  {
+   "time": "21:04",
+   "text": "Adrian replies to the auditor: \"He's just walked in. I'll call you tomorrow.\""
+  },
+  {
+   "time": "About 21:20",
+   "text": "Adrian says he will report the theft. Daniel strikes him with the bronze award. The killing is impulsive. The cover-up is deliberate."
+  },
+  {
+   "time": "21:52",
+   "text": "At Adrian's workstation, Daniel creates a false entry: \"21:00, Marcus, final conversation\"."
+  },
+  {
+   "time": "21:55",
+   "text": "Rain begins."
+  },
+  {
+   "time": "22:14",
+   "text": "Daniel calls his own mobile from the desk phone and plays an old dictation aloud from his tablet. Rosa, passing the door, hears Adrian's voice."
+  },
+  {
+   "time": "22:21",
+   "text": "Daniel leaves through the service door with the red folder and walks out into the rain. That is how he got soaked."
+  },
+  {
+   "time": "22:35",
+   "text": "Eleanor returns. At 22:48 she finds her husband."
+  }
+ ],
+ "classes": {
+  "E01": "misread",
+  "E02": "factual",
+  "E03": "misread",
+  "E04": "factual",
+  "E05": "factual",
+  "E06": "mistaken",
+  "E07": "factual",
+  "E08": "fabricated",
+  "E09": "fabricated",
+  "E10": "factual",
+  "E11": "misread",
+  "E12": "factual",
+  "E13": "factual",
+  "E14": "factual",
+  "E15": "factual",
+  "E16": "factual",
+  "E17": "factual",
+  "E18": "factual",
+  "E19": "misread",
+  "E20": "misread",
+  "E21": "factual",
+  "E22": "misread",
+  "S_RO_VOICE": "mistaken",
+  "S_DA_HOME": "deceptive",
+  "S_DA_SOAKED": "deceptive",
+  "S_DA_CALLED": "deceptive",
+  "S_DA_FOLDER": "deceptive",
+  "S_DA_CAL": "deceptive",
+  "S_DA_LEFT": "deceptive",
+  "S_EL_OPERA": "deceptive",
+  "S_MA_NEVER": "deceptive",
+  "S_MA_HQ": "deceptive",
+  "S_SO_NEVER": "deceptive"
+ },
+ "classNotes": {
+  "E01": "Genuine, but it looks like Adrian calling Daniel. It was Daniel calling his own phone from inside the tower.",
+  "E03": "Genuine payments, but Marcus's login hid Daniel's hands.",
+  "E06": "Rosa is sincere. She heard a recording.",
+  "E08": "Written by Daniel to put Sophia in the lobby.",
+  "E09": "The 21:00 entry was planted by Daniel at 21:52.",
+  "E11": "A 2022 conference photo passed off as proof.",
+  "E19": "Marcus's glass, from his 20:02 visit, not the attack.",
+  "E20": "A bank condition on a company loan, not a murder plan.",
+  "E22": "Adrian had already offered to settle."
+ },
+ "newspaper": {
+  "name": "The Varnholt Ledger",
+  "closed": {
+   "headline": "THE LAST CALL WAS A RECORDING",
+   "deck": "Assistant charged with the murder of Adrian Cole after investigator proves the 22:14 call came from a dead man's desk",
+   "body": [
+    "Daniel Brooks, 31, personal assistant to the late Adrian Cole, was charged last night with his employer's murder and with the theft of $2.4 million from Cole-Reed Systems through a shell company, Northlight Consulting.",
+    "The case turned on a phone call. At 22:14 on Thursday, a call from Mr Cole's desk reached Mr Brooks's mobile, and the family's housekeeper heard Mr Cole's voice through the office door. For hours it was the one fact everyone agreed on.",
+    "It was false. Forensic analysis showed the handset was first lifted at least 45 minutes after the attack. Telecom records placed Mr Brooks's phone inside Halden Tower, not at his flat in Eastmoor. The voice was a dictation recorded two days earlier and played from his work tablet.",
+    "Business partner Marcus Reed, whose name was used to approve the payments, was cleared. Housekeeper Rosa Delgado, whose honest account was used against the truth, has asked for privacy."
+   ]
+  },
+  "secured": {
+   "headline": "ASSISTANT CHARGED IN HALDEN TOWER KILLING",
+   "deck": "Prosecutors build their case on call records, a borrowed key card and a missing red folder",
+   "body": [
+    "Daniel Brooks, personal assistant to Cole-Reed co-founder Adrian Cole, has been charged with his murder.",
+    "Investigators say Mr Brooks returned to Halden Tower through the service entrance using a spare key card he never gave back, and that a phone call made from Mr Cole's office at 22:14 was staged to make him appear alive.",
+    "Prosecutors are expected to set out the full sequence at trial. Questions remain about how much of the night's other testimony will stand up."
+   ]
+  },
+  "wrong": {
+   "headline": "HALDEN TOWER ARREST COLLAPSES",
+   "deck": "Accusation fails within hours as the evidence clears the accused. The killer of Adrian Cole remains free.",
+   "body": [
+    "An arrest in the killing of Cole-Reed co-founder Adrian Cole collapsed last night after records placed the accused elsewhere when the attack took place.",
+    "A spokesperson for the investigation said the case remains open. \"We named the wrong person. We will not do it twice.\""
+   ]
+  }
+ }
+}

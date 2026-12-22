@@ -1,0 +1,48 @@
+{
+ "cases": [
+  {
+   "id": "case-000",
+   "folder": "case-000",
+   "number": "000",
+   "title": "The Broken Window",
+   "tutorial": true,
+   "status": "available",
+   "thumbnail": "assets/images/thumb-case-000.svg",
+   "playtime": "2 min",
+   "difficulty": "Tutorial"
+  },
+  {
+   "id": "case-001",
+   "folder": "case-001",
+   "number": "001",
+   "title": "The Last Call",
+   "status": "available",
+   "thumbnail": "assets/images/thumb-case-001.svg",
+   "playtime": "30 min",
+   "difficulty": "All levels",
+   "blurb": "A CEO dead in his office. A call he made at 22:14. A housekeeper who heard him. Prove whether he was alive."
+  },
+  {
+   "id": "case-002",
+   "folder": null,
+   "number": "002",
+   "title": "The Glass Alibi",
+   "status": "locked",
+   "note": "In development",
+   "thumbnail": "assets/images/thumb-case-002.svg",
+   "playtime": "—",
+   "difficulty": "—"
+  },
+  {
+   "id": "case-003",
+   "folder": null,
+   "number": "003",
+   "title": "Dead Letter Office",
+   "status": "locked",
+   "note": "In development",
+   "thumbnail": "assets/images/thumb-case-003.svg",
+   "playtime": "—",
+   "difficulty": "—"
+  }
+ ]
+}

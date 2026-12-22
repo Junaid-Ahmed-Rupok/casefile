@@ -1,0 +1,1439 @@
+{
+ "subjects": {
+  "EL": {
+   "intro": "Inspector. I've given a statement already, but I gather repetition is the point.",
+   "unmoved": "I can see what it is. I can't see why you're showing it to me.",
+   "rebuttal": "That proves something, I'm sure. Not what you'd like it to.",
+   "compareDefault": "Other people's accounts are their own business. Mine is accurate.",
+   "compare": {
+    "MA": "Marcus says a great many things at volume. Volume is not evidence.",
+    "DA": "Daniel's memory is better than mine. That has never once made him right about me.",
+    "SO": "I've never met Ms Bennett. I've read her. That was enough.",
+    "RO": "If Rosa says she heard it, she heard it. Rosa doesn't embroider."
+   },
+   "statements": {
+    "S_EL_LEFT_HOME": {
+     "text": {
+      "easy": "I left the flat at 19:08.",
+      "normal": "I left the flat a little after seven.",
+      "hard": "I left as Rosa was clearing away the soup Adrian hadn't touched."
+     },
+     "summary": "I left the flat a little after seven.",
+     "press": {
+      "lines": [
+       "Adrian was at his desk with the door shut. Daniel was hovering outside it holding a red folder. Rosa was making soup nobody would eat. A normal Thursday."
+      ]
+     },
+     "gap": {
+      "explain": "This is true: the access log shows her leaving at 19:08. Challenge a claim that the records contradict.",
+      "nudge": "The records agree with this one."
+     }
+    },
+    "S_EL_OPERA": {
+     "text": {
+      "easy": "I was at the Meridian Opera House until the final curtain at 22:30.",
+      "normal": "I was at the Meridian. Tosca. I stayed until the final curtain, half past ten.",
+      "hard": "I was at the Meridian for Tosca. I stayed until Scarpia had finished dying and the house lights came up."
+     },
+     "summary": "I was at the opera until the final curtain.",
+     "press": {
+      "lines": [
+       "Box C. The soprano was flat in the second act. I could describe the costumes, if costumes are evidence now."
+      ]
+     },
+     "gap": {
+      "explain": "Eleanor claims she was at the opera until 22:30. The Meridian is a 20-minute drive away. Find a record of when she reached Halden Tower, or of where she really was.",
+      "nudge": "When did the building see her come home, and how far is the opera?"
+     }
+    },
+    "S_EL_OPERA_R": {
+     "revised": true,
+     "text": "I left the opera at ten to nine and met a divorce lawyer at the Hotel Corvane until ten past ten.",
+     "summary": "I was at the Hotel Corvane with a lawyer."
+    },
+    "S_EL_MARRIAGE": {
+     "text": "We were civil. Civility is underrated.",
+     "summary": "Our marriage was civil.",
+     "press": {
+      "lines": [
+       "Yes, I'd thought about leaving. Thinking is not a crime, though I gather you'd like it to be."
+      ]
+     },
+     "gap": {
+      "explain": "Nothing in the file contradicts this. Their marriage was cold, not violent.",
+      "nudge": "Nothing here proves otherwise."
+     }
+    },
+    "S_EL_PRENUP": {
+     "text": "The prenuptial agreement is severe. If I left, I left with what I brought.",
+     "summary": "The prenuptial agreement is severe.",
+     "press": {
+      "lines": [
+       "Which was a good education and an excellent coat. I'm aware that a dead husband is worth more to me than a divorced one, and I know how that looks.",
+       "I didn't need him dead, Inspector. I needed a lawyer."
+      ]
+     },
+     "gap": {
+      "explain": "This is true, and it is a motive, not a lie. Look for a claim about where she was.",
+      "nudge": "This is a motive, not a lie."
+     }
+    }
+   },
+   "questions": [
+    {
+     "id": "q_el_found",
+     "topic": "The night",
+     "label": "Finding Adrian",
+     "ask": "Tell me how you found him.",
+     "response": [
+      {
+       "easy": "I came home at 22:35. The flat was quiet, which it usually is. At 22:48 I opened his office door.",
+       "normal": "I came home at twenty-five to eleven. The flat was quiet, which it usually is. At twelve minutes to eleven I opened his office door.",
+       "hard": "I came home, asked Rosa whether he had eaten, poured a glass of water, and opened his office door a few minutes before I called you."
+      },
+      "You have the rest. I'd rather not say it aloud twice in one night."
+     ],
+     "bonus": "He kept that door shut for eleven years. The one night I didn't knock, I wish I had."
+    },
+    {
+     "id": "q_el_evening",
+     "topic": "Whereabouts",
+     "label": "Your evening",
+     "ask": "Where were you this evening?",
+     "response": [
+      {
+       "stmt": "S_EL_LEFT_HOME"
+      },
+      {
+       "stmt": "S_EL_OPERA"
+      }
+     ],
+     "bonus": "I always go alone. Adrian hated opera. It was the one thing we agreed he was wrong about."
+    },
+    {
+     "id": "q_el_marriage",
+     "topic": "Motive",
+     "label": "Your marriage",
+     "ask": "How were things between you and Adrian?",
+     "response": [
+      {
+       "stmt": "S_EL_MARRIAGE"
+      },
+      "It was a merger that outlived its strategy."
+     ],
+     "bonus": "We had dinner together on Sundays. That was the treaty."
+    },
+    {
+     "id": "q_el_prenup",
+     "topic": "Motive",
+     "label": "The prenuptial agreement",
+     "ask": "Tell me about the prenuptial agreement.",
+     "response": [
+      {
+       "stmt": "S_EL_PRENUP"
+      }
+     ]
+    },
+    {
+     "id": "q_el_insurance",
+     "topic": "Evidence",
+     "label": "The insurance policy",
+     "ask": "Five million dollars on his life. Why?",
+     "requires": {
+      "evidence": "E20"
+     },
+     "response": [
+      "The bank's idea, not mine. Harbour Bank wanted the founder's life insured before they'd extend the company loan in August.",
+      "Read the file note. I countersigned it. Countersigning things is most of what a marriage is."
+     ],
+     "bonus": "Adrian joked that it made him the most valuable thing in the flat. It was not a good joke."
+    },
+    {
+     "id": "q_el_daniel",
+     "topic": "People",
+     "label": "Daniel Brooks",
+     "ask": "What do you make of Daniel?",
+     "response": [
+      "Daniel remembers everything. It's either a gift or a symptom.",
+      "He's been very attentive to Adrian lately. Very attentive to Adrian's post."
+     ],
+     "bonus": "He once corrected me about my own birthday. He was right."
+    },
+    {
+     "id": "q_el_marcus",
+     "topic": "People",
+     "label": "Marcus Reed",
+     "ask": "And Marcus Reed?",
+     "response": [
+      "Marcus is a smoke alarm: loud, and only occasionally right.",
+      "He and Adrian were fighting about the Aldane sale. Marcus needs the money. Everyone knows, because Marcus is incapable of needing something quietly."
+     ]
+    },
+    {
+     "id": "q_el_rosa",
+     "topic": "People",
+     "label": "Rosa Delgado",
+     "ask": "How well do you know Rosa?",
+     "response": [
+      "Rosa is the only person in that flat who was ever kind for free. Leave her be."
+     ],
+     "bonus": "She sends money home every month. Adrian never knew. I paid her a little extra so she wouldn't have to choose."
+    },
+    {
+     "id": "q_el_call",
+     "topic": "The night",
+     "label": "The 22:14 call",
+     "ask": "Rosa says she heard Adrian at a quarter past ten.",
+     "response": [
+      "If Rosa says it, she believes it.",
+      "Whether believing it makes it true is your department, not mine."
+     ]
+    },
+    {
+     "id": "q_el_sophia",
+     "topic": "People",
+     "label": "Sophia Bennett",
+     "ask": "Do you know the journalist, Sophia Bennett?",
+     "response": [
+      "Only by byline. Adrian was suing her. He enjoyed it more than he enjoyed most things."
+     ]
+    },
+    {
+     "id": "q_el_lawyer",
+     "topic": "Whereabouts",
+     "label": "The divorce lawyer",
+     "ask": "Why lie about the opera?",
+     "requires": {
+      "contradiction": "C8"
+     },
+     "response": [
+      "Ines Varga. I'd been putting it off for a year. I chose Thursday because Adrian never left his office on Thursdays.",
+      "I told you the opera because 'consulting a divorce lawyer on the night my husband died' is a sentence that hangs people."
+     ],
+     "bonus": "I'd already written the letter. It's in my bag. I suppose I don't need to send it now."
+    }
+   ],
+   "challenges": [
+    {
+     "statement": "S_EL_OPERA",
+     "evidence": [
+      "E07",
+      "E14"
+     ],
+     "contradiction": "C8",
+     "revised": "S_EL_OPERA_R",
+     "unlocks": [
+      "E14"
+     ],
+     "expression": "shaken",
+     "response": [
+      "The building has me coming in at 22:35. The curtain came down at 22:30, and the Meridian is twenty minutes away. Well done.",
+      "No, I did not drive at ninety. I left the Meridian at ten to nine. I was at the Hotel Corvane with a divorce lawyer until ten past ten.",
+      "Here. The bar receipt. I'd rather you had it from me than from the waiter."
+     ]
+    }
+   ],
+   "reactions": {
+    "E01": "A call from his desk to Daniel's mobile. Adrian called Daniel more often than he called me. That isn't news.",
+    "E02": "'He's just walked in.' Who? Adrian never told me who walked in. He rarely told me who walked out.",
+    "E03": "Money going somewhere it shouldn't. I'm a historian, not an accountant. But I'd look at whoever approves things.",
+    "E04": "His handwriting. 'Not M's hands.' He wrote in riddles when he was angry. It saved him from saying things out loud.",
+    "E05": "I've never met that woman. Should I be offended that she got a better seat than I did?",
+    "E06": "Rosa's statement. I wouldn't argue with Rosa. Nobody wins.",
+    "E07": "The doors. I left at 19:08 and came back at 22:35, as you can see. Riveting.",
+    "E08": "Not mine. Not my world.",
+    "E09": "Marcus at nine for a 'final conversation'. Adrian didn't write 'final' about anything. He thought he'd live for ever.",
+    "E10": "Daniel signed for it. Daniel signs for everything. I've watched him sign for my flowers.",
+    "E11": "Marcus shaking hands. Marcus shakes hands with lamp posts.",
+    "E12": "I'd rather not hear about the handset. Tell me what it means, not what's on it.",
+    "E13": "It was dry when I went out and pouring when I came home. I'm told that's called weather.",
+    "E14": "My receipt. You have it. What more do you want, the lawyer's invoice?",
+    "E15": "Daniel's tablet. He carries it the way other people carry rosaries.",
+    "E16": "A recording? Adrian dictated everything. He would dictate a shopping list to a machine rather than say it to a person.",
+    "E17": "Marcus at headquarters. I'm sure he enjoyed being somewhere he could shout at the cleaners.",
+    "E18": "That was his favourite object in the flat. Of course it was.",
+    "E19": "Marcus's glass. So Marcus was here. He told me last week he hadn't seen Adrian in a month.",
+    "E20": "The policy. I've explained the policy. I'll explain it more slowly if you'd like.",
+    "E21": "I don't know anything about the building's spare cards. I have one. It works.",
+    "E22": "Adrian collected enemies the way some men collect watches."
+   }
+  },
+  "MA": {
+   "intro": "Look, I've got a board meeting at eight and a lawyer who bills by the breath. Ask.",
+   "unmoved": "What's that supposed to be, a gotcha? It's a piece of paper. I've got a thousand pieces of paper.",
+   "rebuttal": "That? That doesn't prove a thing about me, and you know it. Try again.",
+   "compareDefault": "They're lying, or they're wrong, or both. Doesn't change what I told you.",
+   "compare": {
+    "EL": "Eleanor has never once told the truth about where she spends an evening.",
+    "DA": "Daniel? Daniel's a good kid. If Daniel says it, it's probably true. Probably.",
+    "SO": "Anything Bennett says should come with a retraction attached.",
+    "RO": "Rosa's a saint. A saint who heard what she heard."
+   },
+   "statements": {
+    "S_MA_NEVER": {
+     "text": "I didn't see Adrian at all on Thursday. Not once.",
+     "summary": "I never saw Adrian that day.",
+     "press": {
+      "lines": [
+       "We'd said everything worth saying by email. Ask my lawyer, he's got a folder thicker than your arm."
+      ]
+     },
+     "gap": {
+      "explain": "Marcus claims he never saw Adrian that day. You need something that places him in the apartment: a door record, or something he touched there.",
+      "nudge": "What places Marcus at Halden Tower?"
+     }
+    },
+    "S_MA_NEVER_R": {
+     "revised": true,
+     "text": "I went up at eight, we fought about the sale, and I left before nine. He was alive and shouting.",
+     "summary": "I visited from eight until before nine."
+    },
+    "S_MA_HQ": {
+     "text": {
+      "easy": "I was at headquarters all evening. From six until twenty past eleven.",
+      "normal": "I was at headquarters all evening.",
+      "hard": "I was at headquarters all evening, until the cleaners threw me out."
+     },
+     "summary": "I was at headquarters all evening.",
+     "press": {
+      "lines": [
+       "All right, 'all evening' is a figure of speech. I got there around nine. The badge log will tell you to the minute."
+      ]
+     },
+     "gap": {
+      "explain": "This claim covers the early evening too. Halden Tower's door log records every visitor and when they came and went.",
+      "nudge": "Who signed in at Halden Tower at eight?"
+     }
+    },
+    "S_MA_SALE": {
+     "text": "Aldane offered ninety-two million. Adrian wanted to keep 'building'.",
+     "summary": "Adrian was blocking the sale.",
+     "press": {
+      "lines": [
+       "Building what? A monument to himself?",
+       "Yes, I owe money. Six hundred thousand. Everybody in this city owes somebody. That's what a city is."
+      ]
+     },
+     "gap": {
+      "explain": "This is true. It is his motive, not a lie.",
+      "nudge": "That's a motive, not a lie."
+     }
+    },
+    "S_MA_NORTHLIGHT": {
+     "text": "I've never heard of Northlight Consulting.",
+     "summary": "I never heard of Northlight.",
+     "press": {
+      "lines": [
+       "My login? Then somebody's been wearing my login like a coat.",
+       "Check where those approvals came from. I can't approve a payment from my phone. I can barely open my email. Ask Daniel, he does all that for us."
+      ]
+     },
+     "gap": {
+      "explain": "Nothing contradicts this. The auditor's email says the approvals were made from a device that was not his.",
+      "nudge": "Who actually made those approvals?"
+     }
+    }
+   },
+   "questions": [
+    {
+     "id": "q_ma_company",
+     "topic": "Background",
+     "label": "Cole-Reed Systems",
+     "ask": "Tell me about the company.",
+     "response": [
+      "I built half that company with my own hands. Adrian built the other half with my patience.",
+      "Eleven years. You don't get eleven years in this business by being nice."
+     ],
+     "bonus": "The first contract we ever signed is framed in my office. Adrian's signature is bigger than mine. Of course it is."
+    },
+    {
+     "id": "q_ma_day",
+     "topic": "Whereabouts",
+     "label": "Seeing Adrian",
+     "ask": "When did you last see Adrian?",
+     "response": [
+      {
+       "stmt": "S_MA_NEVER"
+      }
+     ]
+    },
+    {
+     "id": "q_ma_where",
+     "topic": "Whereabouts",
+     "label": "Your whereabouts",
+     "ask": "Where were you this evening?",
+     "response": [
+      {
+       "stmt": "S_MA_HQ"
+      },
+      "Here. Take the badge export. Security sends it to me every night, because I asked them to, because I trust nobody."
+     ],
+     "unlocks": [
+      "E17"
+     ],
+     "bonus": "I keep copies of everything. Paper doesn't change its story."
+    },
+    {
+     "id": "q_ma_sale",
+     "topic": "Motive",
+     "label": "The Aldane sale",
+     "ask": "What was the fight about?",
+     "response": [
+      {
+       "stmt": "S_MA_SALE"
+      }
+     ]
+    },
+    {
+     "id": "q_ma_debt",
+     "topic": "Motive",
+     "label": "Your debts",
+     "ask": "I hear you owe money.",
+     "response": [
+      "Who told you that? ... Fine. Six hundred thousand. A bridge loan that turned into a bridge to nowhere.",
+      "The sale would have cleared it in a week. Adrian knew that. He enjoyed knowing it."
+     ],
+     "bonus": "I've got the loan papers in my car. You want them? Take them. I've got nothing to hide on paper."
+    },
+    {
+     "id": "q_ma_northlight",
+     "topic": "Evidence",
+     "label": "Northlight Consulting",
+     "ask": "Eleven payments to Northlight, under your login.",
+     "requires": {
+      "evidence": "E03"
+     },
+     "response": [
+      {
+       "stmt": "S_MA_NORTHLIGHT"
+      }
+     ]
+    },
+    {
+     "id": "q_ma_glass",
+     "topic": "Evidence",
+     "label": "The whisky glass",
+     "ask": "Your fingerprints are on a glass in his office.",
+     "response": [
+      "A glass? Adrian poured for half the city. You want to fingerprint the whole of Varnholt, be my guest."
+     ]
+    },
+    {
+     "id": "q_ma_daniel",
+     "topic": "People",
+     "label": "Daniel Brooks",
+     "ask": "What about Daniel Brooks?",
+     "response": [
+      "Daniel? Good kid. Too good. Remembers your coffee order from 2019.",
+      "Adrian worked him like a mule and promised him the moon. Head of Operations. Then he took the moon back."
+     ],
+     "bonus": "I offered him a job in sales once. He said he preferred to be useful. Who says that?"
+    },
+    {
+     "id": "q_ma_eleanor",
+     "topic": "People",
+     "label": "Eleanor Cole",
+     "ask": "And Eleanor?",
+     "response": [
+      "Ask Eleanor about the opera. Ask her who she was sitting next to."
+     ]
+    },
+    {
+     "id": "q_ma_sophia",
+     "topic": "People",
+     "label": "Sophia Bennett",
+     "ask": "Sophia Bennett has been writing about you.",
+     "response": [
+      "That woman has been trying to hang me in print for a year. Somebody's feeding her, and it isn't me."
+     ]
+    },
+    {
+     "id": "q_ma_calendar",
+     "topic": "Evidence",
+     "label": "The 21:00 entry",
+     "ask": "Adrian's calendar has you down for 21:00.",
+     "requires": {
+      "evidence": "E09"
+     },
+     "response": [
+      "Nine o'clock? 'Final conversation'? I never agreed to any conversation.",
+      "Adrian didn't book me, he summoned me, and he didn't summon me for nine."
+     ]
+    },
+    {
+     "id": "q_ma_tablet",
+     "topic": "Evidence",
+     "label": "Tablet CR-T-114",
+     "ask": "Do you know tablet CR-T-114?",
+     "requires": {
+      "evidence": "E15"
+     },
+     "response": [
+      "CR-T-114? That's one of the admin tablets. Daniel's, isn't it? He's had it glued to his hand on every flight for two years."
+     ]
+    }
+   ],
+   "challenges": [
+    {
+     "statement": "S_MA_NEVER",
+     "evidence": [
+      "E07",
+      "E19"
+     ],
+     "contradiction": "C7",
+     "revised": "S_MA_NEVER_R",
+     "expression": "shaken",
+     "response": [
+      "All right! All right. I went up. Eight o'clock. We fought about the sale, I said things I'll regret until I die, and I left.",
+      "He was alive. He was shouting. Dead men don't shout, Inspector. I was out of that building before a quarter to nine."
+     ]
+    },
+    {
+     "statement": "S_MA_HQ",
+     "evidence": [
+      "E07"
+     ],
+     "contradiction": "C7",
+     "revised": "S_MA_NEVER_R",
+     "expression": "shaken",
+     "response": [
+      "So I stopped at Halden Tower on the way. So what? Forty minutes. We shouted. Then I drove to the office.",
+      "The badge log says eight minutes past nine, doesn't it? It's a twenty-five minute drive. Do the sums."
+     ]
+    }
+   ],
+   "reactions": {
+    "E01": "Adrian called Daniel at quarter past ten? Of course he did. Daniel was the only one still answering his calls.",
+    "E02": "'Someone is using his name, not his hands.' His name. That's my name. You see? Somebody's framing me!",
+    "E03": "Under my login? Then somebody's been wearing my login like a coat. Check the device. I barely know how to open my email.",
+    "E04": "'M's name, not M's hands.' He knew. Adrian knew it wasn't me. Thank God for that.",
+    "E05": "Bennett? In the lobby? Waiting for me, I bet. Waiting to ruin me.",
+    "E06": "So Rosa heard him at quarter past ten. I was at headquarters by then. Somebody write that down.",
+    "E07": "A door log. I've seen door logs. It says what it says.",
+    "E08": "'You want Reed?' Somebody set that up. Somebody's been setting me up for months.",
+    "E09": "Nine o'clock 'final conversation'? I never agreed to that. Check when it was written.",
+    "E10": "A red folder. If that was the audit, I never saw it. Nobody showed me anything.",
+    "E11": "That's the Tech Summit! Two years ago! That man handed me a lanyard. That's Northlight's 'director'? He's a volunteer!",
+    "E12": "Blood on the phone. Don't. Just don't.",
+    "E13": "It was dry when I drove to the office. Started bucketing later. What does it matter?",
+    "E14": "Eleanor at the Corvane with a lawyer? Ha. I knew it.",
+    "E15": "Daniel's tablet. There you go. Ask Daniel.",
+    "E16": "Adrian's voice off a recording. Somebody played it. Somebody wanted that call to happen.",
+    "E17": "My badge log. Eight minutes past nine. That's twenty-five minutes from Halden Tower. I'm not a helicopter.",
+    "E18": "His award. He made me stand next to him while they handed it over.",
+    "E19": "My glass. Fine. Yes. It's my glass.",
+    "E20": "The insurance was the bank's idea. We both signed. Eleanor gets most of it, the company gets the rest. Don't look at me.",
+    "E21": "A spare card? I don't know about the building's spare cards. I used the front door, like a person.",
+    "E22": "Adrian suing Bennett. Best thing he ever did, worst way he ever did it."
+   }
+  },
+  "DA": {
+   "intro": "Inspector. Anything I can do. I've already made a list of everyone with access to his calendar, in case it's useful.",
+   "unmoved": "I'm not sure what you'd like me to say about it. I'm happy to look at it for as long as you need.",
+   "rebuttal": "I don't see how that changes anything I've told you. I'm trying very hard to be helpful.",
+   "compareDefault": "I can only tell you what I saw. I've tried to be exact.",
+   "compare": {
+    "RO": "Rosa heard him too, at about a quarter past ten. You see? We both did.",
+    "EL": "Mrs Cole's evenings were her own. I never asked.",
+    "MA": "Mr Reed was very upset that evening. I don't think he'd mind my saying so.",
+    "SO": "I don't know Ms Bennett. I've only read her."
+   },
+   "statements": {
+    "S_DA_LEFT": {
+     "text": {
+      "easy": "I left at 20:47. I remember because the lobby clock and my phone disagreed by a minute.",
+      "normal": "I left at a quarter to nine. 20:47, actually. The lobby clock and my phone disagreed by a minute.",
+      "hard": "I left just after Mr Reed's shouting stopped, once the lift had come back up for me."
+     },
+     "summary": "I left at 20:47 and didn't come back.",
+     "press": {
+      "lines": [
+       "I went straight to the station. Varnholt Central. I didn't stop for anything. Not even a coffee, which you'll understand is unusual for me."
+      ]
+     },
+     "gap": {
+      "explain": "Daniel says he left and did not come back. Look for someone entering the building later with access that leads back to him.",
+      "nudge": "Did anyone come in after he left, and whose access did they use?"
+     }
+    },
+    "S_DA_LEFT_R": {
+     "revised": true,
+     "text": "I signed out spare card 0007 in September and thought I had returned it.",
+     "summary": "I had card 0007 and thought I returned it."
+    },
+    "S_DA_SOAKED": {
+     "text": "It was pouring. I was soaked through by the time I reached the station. My shoes squeaked all the way to Eastmoor.",
+     "summary": "I got soaked walking to the station after leaving at 20:47.",
+     "press": {
+      "lines": [
+       "Ask anyone on the 21:05 to Eastmoor. Half the carriage looked as if they had swum."
+      ]
+     },
+     "gap": {
+      "explain": "This claim is about the weather on his walk, just after 20:47. A weather record for the evening would settle it.",
+      "nudge": "What was the weather actually doing just before nine?"
+     }
+    },
+    "S_DA_SOAKED_R": {
+     "revised": true,
+     "text": "I may have been caught in the rain later. I don't remember exactly.",
+     "summary": "I may have been caught in the rain later."
+    },
+    "S_DA_HOME": {
+     "text": "I was at home in Eastmoor when he rang, on the sofa, still drying my hair.",
+     "summary": "I took the call at home in Eastmoor.",
+     "press": {
+      "lines": [
+       "Flat 4B, Corran Street. There's a door camera on the building, though I don't think it works. Nothing in Eastmoor works."
+      ]
+     },
+     "gap": {
+      "explain": "Daniel says his phone was in Eastmoor at 22:14. The phone network records which cell a phone answers through.",
+      "nudge": "Where did Daniel's phone actually answer that call?"
+     }
+    },
+    "S_DA_HOME_R": {
+     "revised": true,
+     "text": "Perhaps the network routed it strangely. I was at home.",
+     "summary": "Perhaps the network routed it strangely."
+    },
+    "S_DA_CALLED": {
+     "text": {
+      "easy": "Mr Cole rang me at 22:14 exactly and told me to push the Lisbon meeting to Friday and cancel the car.",
+      "normal": "Mr Cole rang me at about a quarter past ten. 22:14, my phone says. He told me to push the Lisbon meeting to Friday and cancel the car.",
+      "hard": "Mr Cole rang me while I was drying my hair, just before the late news. He told me to push the Lisbon meeting to Friday and cancel the car."
+     },
+     "summary": "Mr Cole called me at 22:14.",
+     "press": {
+      "lines": [
+       "He sounded tired. A little flat. He didn't wait for me to answer properly; he just said it and rang off. That was very like him."
+      ]
+     },
+     "gap": {
+      "explain": "The question is whether Adrian could have made that call at all. The handset itself may show when it was first touched after the attack.",
+      "nudge": "Could Adrian physically have lifted the handset at 22:14?"
+     }
+    },
+    "S_DA_CALLED_R": {
+     "revised": true,
+     "text": "I heard a voice I took to be his.",
+     "summary": "I heard a voice I took to be his."
+    },
+    "S_DA_FOLDER": {
+     "text": "A red folder? No. I don't recall any red folder. Couriers come all day.",
+     "summary": "I never saw a red folder.",
+     "press": {
+      "lines": [
+       "If I signed for something, I passed it on. I'm a conduit, Inspector. Things go through me. I don't keep them."
+      ]
+     },
+     "gap": {
+      "explain": "Daniel denies ever seeing the folder. A delivery record would show who took it in.",
+      "nudge": "Who signed for the 18:40 delivery?"
+     }
+    },
+    "S_DA_FOLDER_R": {
+     "revised": true,
+     "text": "I signed for the folder and left it on his desk. I didn't look inside.",
+     "summary": "I signed for the folder and left it on his desk."
+    },
+    "S_DA_CAL": {
+     "text": {
+      "easy": "Mr Cole told me Mr Reed was coming back at 21:00 for a final conversation. It's in his calendar.",
+      "normal": "Mr Cole told me Mr Reed was coming back at nine for a final conversation. It's in his calendar.",
+      "hard": "Mr Cole told me Mr Reed was coming back once I'd gone, for a final conversation. It's in his calendar."
+     },
+     "summary": "Adrian scheduled Marcus for 21:00.",
+     "press": {
+      "lines": [
+       "He always entered things himself after I left. He liked to have the last word, even with his calendar."
+      ]
+     },
+     "gap": {
+      "explain": "Daniel says Adrian booked Marcus for 21:00. Compare when the entry was created with when Adrian was attacked, or check where Marcus actually was at nine.",
+      "nudge": "When was that entry written, and where was Marcus at nine?"
+     }
+    },
+    "S_DA_CAL_R": {
+     "revised": true,
+     "text": "Then he must have meant some other nine o'clock.",
+     "summary": "He must have meant another nine o'clock."
+    },
+    "S_DA_PROMO": {
+     "text": "He promised me Head of Operations in March. In October he said next year.",
+     "summary": "My promotion was withdrawn.",
+     "press": {
+      "lines": [
+       "I was disappointed. People are allowed to be disappointed. I didn't stop working. I have never once stopped working."
+      ]
+     },
+     "gap": {
+      "explain": "This is true. It is an apparent motive, not a lie.",
+      "nudge": "That's a grievance, not a lie."
+     }
+    },
+    "S_DA_NORTHLIGHT": {
+     "text": "Northlight was Mr Reed's vendor, I always assumed. I only filed the invoices.",
+     "summary": "Northlight was Marcus's vendor.",
+     "press": {
+      "lines": [
+       "The approvals came under his login. I never questioned it. It isn't my place to question approvals."
+      ]
+     },
+     "gap": {
+      "explain": "Look at which device made the approvals, and who holds that device.",
+      "nudge": "Whose device made the approvals?"
+     }
+    },
+    "S_DA_TABLET": {
+     "text": "CR-T-114 is my work tablet, but passwords get shared in a small office.",
+     "summary": "Other people use my tablet.",
+     "press": {
+      "lines": [
+       "Mr Cole used it sometimes. Mr Reed borrowed it once, at a conference. I'm sure plenty of people have touched it."
+      ]
+     },
+     "gap": {
+      "explain": "Nothing proves exactly who held the tablet at a given moment. Look at what the tablet did and where.",
+      "nudge": "Look at what the tablet played, and when."
+     }
+    }
+   },
+   "questions": [
+    {
+     "id": "q_da_role",
+     "topic": "Background",
+     "label": "Your job",
+     "ask": "What did you do for Adrian?",
+     "response": [
+      "Four years and two months. Calendar, travel, correspondence, the small fires.",
+      "He liked things done before he thought of them. I was good at that. I'm still good at that."
+     ],
+     "bonus": "My mother thinks I work for a bank. It was easier than explaining what a personal assistant does."
+    },
+    {
+     "id": "q_da_evening",
+     "topic": "Whereabouts",
+     "label": "Your evening",
+     "ask": "Walk me through the evening.",
+     "response": [
+      "I prepared the Lisbon briefing. Mr Reed arrived at eight, loudly. I stayed out of the way.",
+      {
+       "stmt": "S_DA_LEFT"
+      }
+     ]
+    },
+    {
+     "id": "q_da_walk",
+     "topic": "Whereabouts",
+     "label": "The walk to the station",
+     "ask": "How did you get home?",
+     "response": [
+      {
+       "stmt": "S_DA_SOAKED"
+      }
+     ],
+     "bonus": "I don't own an umbrella. I keep meaning to buy one. It's on a list."
+    },
+    {
+     "id": "q_da_call",
+     "topic": "The night",
+     "label": "The 22:14 call",
+     "ask": "Tell me about the call.",
+     "response": [
+      {
+       "stmt": "S_DA_CALLED"
+      },
+      {
+       "stmt": "S_DA_HOME"
+      }
+     ]
+    },
+    {
+     "id": "q_da_lisbon",
+     "topic": "The night",
+     "label": "The Lisbon meeting",
+     "ask": "What was the Lisbon meeting?",
+     "response": [
+      "Atlântico Partners. I'd booked the car to the airport. When he rang, I cancelled it straight away. At 22:16, if you need the time."
+     ],
+     "bonus": "I'd packed his bag already. Grey suit, the blue tie. He never noticed who packed his bag."
+    },
+    {
+     "id": "q_da_folder",
+     "topic": "Evidence",
+     "label": "The red folder",
+     "ask": "A red folder was delivered at 18:40.",
+     "requires": {
+      "evidence": "E10"
+     },
+     "response": [
+      {
+       "stmt": "S_DA_FOLDER"
+      }
+     ]
+    },
+    {
+     "id": "q_da_marcus",
+     "topic": "People",
+     "label": "Marcus Reed",
+     "ask": "What happened between Adrian and Marcus?",
+     "response": [
+      "They shouted about the sale. Mr Reed wanted out and Mr Cole wouldn't sign.",
+      {
+       "easy": "I heard 'You'll bury us both.' At 20:31. No, I'm sorry. I don't know the exact minute.",
+       "normal": "I heard 'You'll bury us both.' At half past eight. 20:31. No, I'm sorry, I don't know the exact minute.",
+       "hard": "I heard 'You'll bury us both' just as I was sending... just as I was finishing an email. I don't know the minute."
+      }
+     ]
+    },
+    {
+     "id": "q_da_calendar",
+     "topic": "The night",
+     "label": "The 21:00 appointment",
+     "ask": "Did Adrian have plans after you left?",
+     "response": [
+      {
+       "stmt": "S_DA_CAL"
+      }
+     ]
+    },
+    {
+     "id": "q_da_promotion",
+     "topic": "Motive",
+     "label": "The promotion",
+     "ask": "I hear you were passed over.",
+     "response": [
+      {
+       "stmt": "S_DA_PROMO"
+      }
+     ]
+    },
+    {
+     "id": "q_da_northlight",
+     "topic": "Evidence",
+     "label": "Northlight Consulting",
+     "ask": "You filed the Northlight invoices?",
+     "requires": {
+      "evidence": "E03"
+     },
+     "response": [
+      {
+       "stmt": "S_DA_NORTHLIGHT"
+      }
+     ]
+    },
+    {
+     "id": "q_da_tablet",
+     "topic": "Evidence",
+     "label": "Tablet CR-T-114",
+     "ask": "Tell me about tablet CR-T-114.",
+     "requires": {
+      "any": [
+       {
+        "evidence": "E02"
+       },
+       {
+        "evidence": "E15"
+       }
+      ]
+     },
+     "response": [
+      {
+       "stmt": "S_DA_TABLET"
+      }
+     ]
+    },
+    {
+     "id": "q_da_card",
+     "topic": "Evidence",
+     "label": "Spare card 0007",
+     "ask": "Spare card 0007 is signed out to you.",
+     "requires": {
+      "evidence": "E21"
+     },
+     "response": [
+      "Card 0007. I borrowed it in September when my own card failed. I meant to return it.",
+      "It must be in a drawer somewhere. I'll look tonight. I'm very sorry for the trouble."
+     ]
+    },
+    {
+     "id": "q_da_sophia",
+     "topic": "People",
+     "label": "Sophia Bennett",
+     "ask": "Have you had any contact with Sophia Bennett?",
+     "response": [
+      "The journalist? Mr Cole's lawyers handled all of that. I've never spoken to her. I wouldn't know what to say."
+     ]
+    }
+   ],
+   "challenges": [
+    {
+     "statement": "S_DA_HOME",
+     "evidence": [
+      "E01"
+     ],
+     "contradiction": "C1",
+     "revised": "S_DA_HOME_R",
+     "expression": "guarded",
+     "response": [
+      "Cell towers. They bounce, don't they? Signals do strange things in the rain.",
+      "I was at home. Perhaps the network routed it oddly. I'm not an engineer."
+     ]
+    },
+    {
+     "statement": "S_DA_SOAKED",
+     "evidence": [
+      "E13"
+     ],
+     "contradiction": "C2",
+     "revised": "S_DA_SOAKED_R",
+     "expression": "shaken",
+     "response": [
+      "Dry until five to ten? Then I'm misremembering. It was a long day.",
+      "I may have been caught later. Going out for milk. I don't remember precisely."
+     ]
+    },
+    {
+     "statement": "S_DA_CALLED",
+     "evidence": [
+      "E12"
+     ],
+     "contradiction": "C3",
+     "revised": "S_DA_CALLED_R",
+     "expression": "shaken",
+     "response": [
+      "I heard his voice, Inspector. I know his voice. I've listened to it every day for four years.",
+      "If the phone says... then I heard a voice I took to be his. That's all I can tell you."
+     ]
+    },
+    {
+     "statement": "S_DA_FOLDER",
+     "evidence": [
+      "E10"
+     ],
+     "contradiction": "C5",
+     "revised": "S_DA_FOLDER_R",
+     "expression": "shaken",
+     "response": [
+      "My signature. Yes. I signed for it at twenty to seven and put it on his desk.",
+      "I didn't look inside. I don't look inside things. Where it went after that, I can't say."
+     ]
+    },
+    {
+     "statement": "S_DA_CAL",
+     "evidence": [
+      "E17",
+      "E12"
+     ],
+     "contradiction": "C6",
+     "revised": "S_DA_CAL_R",
+     "expression": "guarded",
+     "response": [
+      "Then he must have meant some other nine o'clock. Or he entered it wrongly. He was tired.",
+      "I only know what he told me."
+     ]
+    },
+    {
+     "statement": "S_DA_LEFT",
+     "evidence": [
+      "E21"
+     ],
+     "revised": "S_DA_LEFT_R",
+     "expression": "shaken",
+     "response": [
+      "That card... I signed it out in September, yes, when mine stopped working. I thought I had returned it.",
+      "If someone used it on Thursday, then someone has my old card. I've been very careless. I'm sorry."
+     ]
+    }
+   ],
+   "reactions": {
+    "E01": "Yes, that's the call. Twenty-two fourteen. You see, it's exactly as I said.",
+    "E02": "Pell & Ward. Mr Cole didn't mention an audit to me. Not once. I'd have remembered.",
+    "E03": "Northlight. Those approvals are under Mr Reed's login. I'd have thought that settled it.",
+    "E04": "'Ask about the tablet.' Mr Cole wrote notes to himself constantly. Most of them were about lunch.",
+    "E05": "That's the journalist, isn't it? In our lobby? How strange. I wonder who let her in.",
+    "E06": "Rosa heard him. Exactly when I said. I'm so glad someone else heard it too.",
+    "E07": "There I am, out at 20:47. Card 0112. Precisely as I told you.",
+    "E08": "Sent from the apartment's guest network? Anyone visiting could use that. Mr Reed used it constantly.",
+    "E09": "That's Mr Reed's nine o'clock. I told you about it. It's right there.",
+    "E10": "Brightline Couriers. They come several times a week. I sign for a great many things.",
+    "E11": "Mr Reed and a stranger. I really couldn't say who that is.",
+    "E12": "I'd rather not look at that. I worked for him for four years.",
+    "E13": "Weather records. Those can be wrong too, can't they? The station is right out on the harbour.",
+    "E14": "Mrs Cole at the Corvane? I had no idea. It isn't my business.",
+    "E15": "Yes, CR-T-114 is mine. But I've told you, other people use it.",
+    "E16": "A dictation. He dictated hundreds. I transcribed most of them. I don't see what this—",
+    "E17": "Mr Reed badged in at 21:08? Then he must have come straight from... somewhere.",
+    "E18": "He was so proud of that award. He had me polish it before every board meeting.",
+    "E19": "Mr Reed's glass. He did drink when he was angry.",
+    "E20": "The insurance was a loan condition. I arranged the medical. He hated needles.",
+    "E21": "My name. September. Yes, I told you, my card failed. I was sure I had returned it.",
+    "E22": "The lawsuit. Mr Cole's lawyers dealt with Ms Bennett. I only diarised the dates."
+   }
+  },
+  "SO": {
+   "intro": "Before you start: I'm not giving you a source. Anything else, ask.",
+   "unmoved": "And? You'll have to give me more than a piece of paper and a meaningful look.",
+   "rebuttal": "That doesn't touch what I said. If you want to catch me out, catch me out properly.",
+   "compareDefault": "That's their account. I don't trade in other people's accounts until I've checked them.",
+   "compare": {
+    "MA": "Marcus calls me a liar in every interview he gives. It's practically his brand.",
+    "DA": "Never met the man.",
+    "EL": "Eleanor Cole. Interesting woman. Never spoke to me either.",
+    "RO": "If the housekeeper says she heard him, she probably believes she did."
+   },
+   "statements": {
+    "S_SO_NEVER": {
+     "text": "I've never set foot in Halden Tower. Not on Thursday, not ever.",
+     "summary": "I never entered Halden Tower.",
+     "press": {
+      "lines": [
+       "I'm a journalist, not a burglar. Rich people's lobbies give me hives. Check your logs if you don't believe me."
+      ]
+     },
+     "gap": {
+      "explain": "Sophia says she never entered the tower. The lobby camera and the door log cover everyone who came in.",
+      "nudge": "Was she ever caught on camera, or signed in?"
+     }
+    },
+    "S_SO_NEVER_R": {
+     "revised": true,
+     "text": "I waited in the lobby from about ten past nine until half past. I never went up.",
+     "summary": "I waited in the lobby and never went up."
+    },
+    "S_SO_EVENING": {
+     "text": "I was working late on a draft.",
+     "summary": "I was working late.",
+     "press": {
+      "lines": [
+       "Fine. I was out. Following a lead. I'll tell you more once I've seen what you've got."
+      ]
+     },
+     "gap": {
+      "explain": "This is vague rather than false. Challenge her firmer claim about the tower.",
+      "nudge": "Try her firmer claim."
+     }
+    },
+    "S_SO_SOURCE": {
+     "text": "I protect sources. Even ones I have never met.",
+     "summary": "I protect my source.",
+     "press": {
+      "lines": [
+       "I don't know who it is. Everything arrived by burner email. It started in October with the transfers, then the photo of Marcus.",
+       "Too good. I know too good when I see it, and I still bit."
+      ]
+     },
+     "gap": {
+      "explain": "Nothing contradicts this. She genuinely does not know her source.",
+      "nudge": "She may be telling the truth here."
+     }
+    },
+    "S_SO_LAWSUIT": {
+     "text": "If his lawsuit went to trial, I was finished.",
+     "summary": "The lawsuit could have finished me.",
+     "press": {
+      "lines": [
+       "They offered to settle on the eleventh. A correction, no damages. I hadn't answered. I wanted to hear what my source had first."
+      ]
+     },
+     "gap": {
+      "explain": "This is true, but the lawsuit was already being settled. It is a weak motive, not a lie.",
+      "nudge": "That's a motive, and a fading one."
+     }
+    }
+   },
+   "questions": [
+    {
+     "id": "q_so_who",
+     "topic": "Background",
+     "label": "Who you are",
+     "ask": "Tell me who you are.",
+     "response": [
+      "Sophia Bennett, Varnholt Ledger. I write about money that goes where it shouldn't."
+     ],
+     "bonus": "My father was a bookkeeper who took the blame for his boss's fraud. I've been reading ledgers since I was nine."
+    },
+    {
+     "id": "q_so_tower",
+     "topic": "Whereabouts",
+     "label": "Halden Tower",
+     "ask": "Have you been to Halden Tower?",
+     "response": [
+      {
+       "stmt": "S_SO_NEVER"
+      }
+     ]
+    },
+    {
+     "id": "q_so_evening",
+     "topic": "Whereabouts",
+     "label": "Your evening",
+     "ask": "Where were you on Thursday evening?",
+     "response": [
+      {
+       "stmt": "S_SO_EVENING"
+      }
+     ]
+    },
+    {
+     "id": "q_so_adrian",
+     "topic": "Motive",
+     "label": "Adrian Cole",
+     "ask": "What was between you and Adrian Cole?",
+     "response": [
+      {
+       "stmt": "S_SO_LAWSUIT"
+      },
+      "Here. The letters. You'll find them anyway, and I'd rather you read both of them."
+     ],
+     "unlocks": [
+      "E22"
+     ]
+    },
+    {
+     "id": "q_so_marcus",
+     "topic": "People",
+     "label": "Marcus Reed",
+     "ask": "You were investigating Marcus Reed.",
+     "response": [
+      "I was. Anonymous material: transfers to a shell called Northlight, a photo of Marcus with its so-called director."
+     ]
+    },
+    {
+     "id": "q_so_source",
+     "topic": "Evidence",
+     "label": "Your source",
+     "ask": "Who is your source?",
+     "response": [
+      {
+       "stmt": "S_SO_SOURCE"
+      }
+     ],
+     "bonus": "I'll tell you one thing, since you asked straight: the emails were always sent in the evening. Someone with an office job."
+    },
+    {
+     "id": "q_so_northlight",
+     "topic": "Evidence",
+     "label": "Northlight Consulting",
+     "ask": "What do you know about Northlight?",
+     "response": [
+      "A shell with a postbox and a website made in an afternoon. Whoever runs it is careful with names and careless with patterns."
+     ]
+    },
+    {
+     "id": "q_so_daniel",
+     "topic": "People",
+     "label": "Daniel Brooks",
+     "ask": "Do you know Daniel Brooks?",
+     "response": [
+      "Never met him. Should I have?"
+     ],
+     "bonus": "Assistants are the best sources in any company. They see everything and nobody sees them."
+    },
+    {
+     "id": "q_so_settlement",
+     "topic": "Motive",
+     "label": "The settlement offer",
+     "ask": "Adrian had offered to settle.",
+     "requires": {
+      "evidence": "E22"
+     },
+     "response": [
+      "A correction, no damages. Adrian was backing down.",
+      "So if you're building me a motive, you're building it on sand."
+     ]
+    },
+    {
+     "id": "q_so_photo",
+     "topic": "Evidence",
+     "label": "The photograph",
+     "ask": "Tell me about the photograph of Marcus.",
+     "requires": {
+      "evidence": "E11"
+     },
+     "response": [
+      "June 2022, the Tech Summit, according to the metadata. I should have checked before. Someone wanted me to see a director, so I saw one."
+     ]
+    }
+   ],
+   "challenges": [
+    {
+     "statement": "S_SO_NEVER",
+     "evidence": [
+      "E05",
+      "E07"
+     ],
+     "contradiction": "C9",
+     "revised": "S_SO_NEVER_R",
+     "unlocks": [
+      "E08",
+      "E11"
+     ],
+     "expression": "shaken",
+     "response": [
+      "That's me. Twenty past nine, lobby sofa, looking like I'd been stood up. Because I had.",
+      "Someone invited me. Here's the message. And here's the photo they sent me last month. I never went up. Check the lifts."
+     ]
+    }
+   ],
+   "reactions": {
+    "E01": "A call record. Cell HT-38... that's an indoor cell, isn't it? Interesting. Not my business, apparently.",
+    "E02": "'Someone is using his name, not his hands.' Oh, that's good. Can I have a copy? No? Worth asking.",
+    "E03": "Those are the transfers my source sent me. Under Marcus's login. Which is exactly what someone would want me to see.",
+    "E04": "'Not M's hands.' So Adrian worked it out before I did. That stings.",
+    "E05": "Yes. That's me.",
+    "E06": "The housekeeper sounds certain. Certain people are the easiest ones to fool.",
+    "E07": "A door log. Yes, I know what's on it.",
+    "E08": "Yes, that's the message. Sent from the apartment's own guest network. I didn't notice that. I should have.",
+    "E09": "A 'final conversation' with Marcus at nine. Convenient for anyone who wanted Marcus in the frame.",
+    "E10": "Pell & Ward. A forensic audit landing on his desk the night he dies. If I were writing this, I'd lead with that.",
+    "E11": "The photo. I've told you what it is.",
+    "E12": "So he was dead before the call. That changes the whole story.",
+    "E13": "Rain from five to ten. I remember. I got caught in it walking to the tram.",
+    "E14": "Eleanor Cole with a divorce lawyer. I'm not going to write that. Some things aren't news.",
+    "E15": "Device CR-T-114 belongs to... Daniel Brooks. Well.",
+    "E16": "Someone played his voice to a witness. That's cold. That's very cold.",
+    "E17": "Marcus at headquarters from eight past nine. My source said he'd be at the tower. My source lied.",
+    "E18": "Is that... no. Put it away, please.",
+    "E19": "Marcus's glass. So he was there earlier. My source wasn't lying about everything.",
+    "E20": "A bank condition on a company loan. I've seen that clause a hundred times. It's dull, not sinister.",
+    "E21": "Card 0007, signed out to Daniel Brooks and never returned. Now that's a story.",
+    "E22": "My lawsuit. I told you about it. Read the second letter."
+   }
+  },
+  "RO": {
+   "intro": "Inspector. Please, sit. You want tea? I make tea when I don't know what to do with my hands.",
+   "unmoved": "I'm sorry, I don't understand these papers. Tell me what you need, and I will try.",
+   "rebuttal": "I know what I heard, Inspector. I am not confused. I am sad, but I am not confused.",
+   "compareDefault": "Everybody remembers in their own way. I remember what I heard.",
+   "compare": {
+    "DA": "Daniel says the same as me. You see? He heard Mr Cole too.",
+    "EL": "Mrs Cole was not home. She came back at twenty-five to eleven.",
+    "MA": "Mr Reed shouts. But he shouted at eight, not at ten.",
+    "SO": "I don't know this lady."
+   },
+   "statements": {
+    "S_RO_CALL": {
+     "text": {
+      "easy": "At 20:55 I called my sister in Porto from the staff room. We talked until 21:50.",
+      "normal": "At five to nine I called my sister in Porto, like every Thursday. We talked until ten to ten.",
+      "hard": "After the dishes I called my sister in Porto, like every Thursday, and we talked until her husband came home from his football."
+     },
+     "summary": "I was on a video call with my sister until about ten to ten.",
+     "press": {
+      "lines": [
+       "The call is on my tablet. Fifty-five minutes. She has many opinions about her husband. Every Thursday, the same opinions."
+      ]
+     },
+     "gap": {
+      "explain": "Her call log confirms this. It is true.",
+      "nudge": "The call log agrees with her."
+     }
+    },
+    "S_RO_VOICE": {
+     "text": {
+      "easy": "At about 22:15 I walked past the office and heard Mr Cole speaking, very clear.",
+      "normal": "At about a quarter past ten I walked past the office and I heard Mr Cole, very clear.",
+      "hard": "When the kitchen was done and the late news was starting, I walked past the office and I heard Mr Cole, very clear."
+     },
+     "summary": "I heard Mr Cole speaking at about 22:15.",
+     "press": {
+      "lines": [
+       "I know his voice for eleven years. It was him. God rest him, it was him.",
+       "I did not knock. He hates when I knock during calls."
+      ]
+     },
+     "gap": {
+      "explain": "Rosa is honest. Her claim is about whose voice she heard. A record of what was actually playing in that room at 22:14, or proof that Adrian could not have spoken, would settle it.",
+      "nudge": "Was it Adrian speaking, or something playing his voice?"
+     }
+    },
+    "S_RO_VOICE_R": {
+     "revised": true,
+     "text": "I heard his voice. I did not hear him.",
+     "summary": "I heard his voice, not him."
+    },
+    "S_RO_SOUND": {
+     "text": "He sounded tired. A little flat. Like when he talks to his little machine for letters.",
+     "summary": "He sounded flat, like his dictation machine.",
+     "press": {
+      "lines": [
+       "Every evening he walked up and down and talked into it. Letters, reminders, everything. 'Daniel, do this. Daniel, do that.'"
+      ]
+     },
+     "gap": {
+      "explain": "This is an honest impression, and an important one. Nothing contradicts it.",
+      "nudge": "She may be closer to the truth than she knows."
+     }
+    },
+    "S_RO_DOORS": {
+     "text": "The office has two doors: ours in the hall, and Mr Cole's own little door to the service corridor.",
+     "summary": "The office has a second door to the service corridor.",
+     "press": {
+      "lines": [
+       "The service corridor goes to the service lift. Only staff use it. Mr Cole, Daniel, the cleaners. Not me; my knees prefer the big lift."
+      ]
+     },
+     "gap": {
+      "explain": "This is true. It explains how someone could come and go unseen.",
+      "nudge": "This is a fact, not a lie."
+     }
+    }
+   },
+   "questions": [
+    {
+     "id": "q_ro_evening",
+     "topic": "Whereabouts",
+     "label": "Your evening",
+     "ask": "How was your evening, Rosa?",
+     "response": [
+      "I served Mr Cole his supper at half past six. He didn't eat it.",
+      {
+       "stmt": "S_RO_CALL"
+      }
+     ],
+     "bonus": "My sister and I, we argue every Thursday about her husband. And every Thursday he is still her husband."
+    },
+    {
+     "id": "q_ro_heard",
+     "topic": "The night",
+     "label": "What you heard",
+     "ask": "Tell me what you heard.",
+     "response": [
+      {
+       "stmt": "S_RO_VOICE"
+      }
+     ]
+    },
+    {
+     "id": "q_ro_words",
+     "topic": "The night",
+     "label": "His exact words",
+     "ask": "What exactly did he say? Every word, if you can.",
+     "response": [
+      "He said: 'Daniel, push the Lisbon meeting to Friday, and cancel the car.' Exactly like this.",
+      "I remember because I thought, poor Daniel, at this hour."
+     ],
+     "unlocks": [
+      "E16"
+     ],
+     "bonus": "He always said \"the car\", never \"my car\". As if there was only one car in the world."
+    },
+    {
+     "id": "q_ro_sound",
+     "topic": "The night",
+     "label": "How he sounded",
+     "ask": "How did he sound?",
+     "response": [
+      {
+       "stmt": "S_RO_SOUND"
+      }
+     ]
+    },
+    {
+     "id": "q_ro_doors",
+     "topic": "The flat",
+     "label": "The office doors",
+     "ask": "How many ways are there into the office?",
+     "response": [
+      {
+       "stmt": "S_RO_DOORS"
+      }
+     ]
+    },
+    {
+     "id": "q_ro_daniel",
+     "topic": "People",
+     "label": "Daniel",
+     "ask": "Tell me about Daniel.",
+     "response": [
+      "Daniel is a good boy. Always polite. He brings me custard tarts from the bakery on Marsh Street.",
+      "Lately he is tired. He works too much. On Thursday he was carrying papers back and forth, back and forth."
+     ],
+     "bonus": "Once he fixed my tablet so I could see my sister's face bigger. He didn't have to do that."
+    },
+    {
+     "id": "q_ro_eleanor",
+     "topic": "People",
+     "label": "Mrs Cole",
+     "ask": "And Mrs Cole?",
+     "response": [
+      "She came home at twenty-five to eleven. She asked me if Mr Cole had eaten. I said no. Then, at ten to eleven, she screamed.",
+      "I will hear it always."
+     ]
+    },
+    {
+     "id": "q_ro_marcus",
+     "topic": "People",
+     "label": "Mr Reed",
+     "ask": "Was Marcus Reed here?",
+     "response": [
+      "He came at eight. Shouting. He left before my call to Porto, before nine. He forgot his coat, then came back for it in the hall."
+     ]
+    },
+    {
+     "id": "q_ro_adrian",
+     "topic": "People",
+     "label": "Mr Cole",
+     "ask": "What was Adrian like to work for?",
+     "response": [
+      "Difficult. Not unkind. Difficult. Eleven years I worked for him, and every Christmas he gave me an envelope and said nothing. I think that was his way."
+     ],
+     "bonus": "He knew my sister's name. He never said it, but he knew it."
+    }
+   ],
+   "challenges": [
+    {
+     "statement": "S_RO_VOICE",
+     "evidence": [
+      "E16"
+     ],
+     "contradiction": "C4",
+     "revised": "S_RO_VOICE_R",
+     "expression": "shaken",
+     "response": [
+      "A recording? The same words, from Tuesday? Played on a machine?",
+      "Oh. Oh, Mother of God. Then he was already... and I walked past the door. I walked past."
+     ]
+    },
+    {
+     "statement": "S_RO_VOICE",
+     "evidence": [
+      "E12"
+     ],
+     "contradiction": "C3",
+     "expression": "shaken",
+     "response": [
+      "The telephone... you are telling me he was hurt long before? But I heard him. I heard him!",
+      "If he could not speak, then what did I hear?"
+     ]
+    }
+   ],
+   "reactions": {
+    "E01": "A call from the office to Daniel. Yes. That is when I heard him.",
+    "E02": "These emails, I don't read. Mr Cole's business was Mr Cole's business.",
+    "E03": "So much money. Where does it go? I don't understand money like this.",
+    "E04": "His writing. He always pressed too hard. He broke pens.",
+    "E05": "Who is this lady in our lobby? I never saw her.",
+    "E06": "Yes, this is what I told the officer. I signed it.",
+    "E07": "So many doors. I don't use the cards much. I live here.",
+    "E08": "I don't understand these computer things, Inspector.",
+    "E09": "Mr Reed at nine o'clock? I don't think so. At nine I was talking to Porto, and I heard nobody come.",
+    "E10": "The red folder! Daniel carried a red folder on Thursday. Back and forth, back and forth.",
+    "E11": "I don't understand these computer things, Inspector. That is Mr Reed, I know. The other man, no.",
+    "E12": "Please. Please, I don't want to see.",
+    "E13": "The rain came late. I closed the kitchen window at ten, and the floor was wet already.",
+    "E14": "Mrs Cole was with a lawyer? Ah. Well. Some marriages need lawyers.",
+    "E15": "Daniel's tablet. He showed me photos of his mother on it once.",
+    "E16": "That is... those are the same words.",
+    "E17": "Mr Reed went to his office. Good. He was very angry, but he is not a bad man.",
+    "E18": "His prize. I dusted it every Monday.",
+    "E19": "Mr Reed's glass. I gave it to him at eight. He drank it like medicine.",
+    "E20": "Insurance. I don't know about insurance.",
+    "E21": "The service card. Daniel told me his card was broken, in September. He took a new one from downstairs.",
+    "E22": "A lawsuit. Mr Cole had many lawyers."
+   }
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "people": [
+  {
+   "id": "OT",
+   "name": "Otto Brandt",
+   "short": "Otto",
+   "age": 61,
+   "occupation": "Baker and owner",
+   "role": "suspect",
+   "portraits": {
+    "neutral": "assets/images/portrait-otto-neutral.svg",
+    "guarded": "assets/images/portrait-otto-guarded.svg",
+    "shaken": "assets/images/portrait-otto-shaken.svg"
+   },
+   "approach": "gentle",
+   "approachNote": "Softens when you are kind.",
+   "background": "Has run the bakery for thirty years. Behind on rent since the market moved.",
+   "relationship": "Owner of the bakery and the insurance claimant.",
+   "fields": [
+    {
+     "key": "claim",
+     "label": "Claimed whereabouts",
+     "stages": [
+      {
+       "when": {
+        "asked": "q_ot_night"
+       },
+       "text": "At home asleep; found the window at 06:10."
+      }
+     ]
+    },
+    {
+     "key": "motive",
+     "label": "Possible motive",
+     "stages": [
+      {
+       "when": {
+        "evidence": "T02"
+       },
+       "text": "A $4,000 insurance claim, with the rent overdue."
+      }
+     ]
+    },
+    {
+     "key": "alibi",
+     "label": "Alibi",
+     "stages": [
+      {
+       "when": {
+        "asked": "q_ot_night"
+       },
+       "text": "None."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LI",
+   "name": "Lise Marr",
+   "short": "Lise",
+   "age": 24,
+   "occupation": "Night baker",
+   "role": "suspect",
+   "portraits": {
+    "neutral": "assets/images/portrait-lise-neutral.svg",
+    "guarded": "assets/images/portrait-lise-guarded.svg",
+    "shaken": "assets/images/portrait-lise-shaken.svg"
+   },
+   "approach": "direct",
+   "approachNote": "Prefers plain questions.",
+   "background": "Works the night ovens from 22:00 to 01:30.",
+   "relationship": "Otto's only employee.",
+   "fields": [
+    {
+     "key": "claim",
+     "label": "Claimed whereabouts",
+     "stages": [
+      {
+       "when": {
+        "asked": "q_li_night"
+       },
+       "text": "Left at 01:30; the window was whole."
+      }
+     ]
+    },
+    {
+     "key": "motive",
+     "label": "Possible motive",
+     "stages": [
+      {
+       "when": {
+        "asked": "q_li_night"
+       },
+       "text": "None known."
+      }
+     ]
+    },
+    {
+     "key": "alibi",
+     "label": "Alibi",
+     "stages": [
+      {
+       "when": {
+        "evidence": "T03"
+       },
+       "text": "Her shift note, signed 01:30."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
